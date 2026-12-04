@@ -1,0 +1,71 @@
+{
+  "range_deg": [
+    -35,
+    35
+  ],
+  "angles_checked": 71,
+  "clear": true,
+  "unintended_collisions": 0,
+  "phone_mount_vertical_clearance_mm": {
+    "highest_moving_part_z": 56.0,
+    "to_phone_holder_bottom": 8.0
+  },
+  "wheel_alignment": [
+    {
+      "wheel": "front_L",
+      "expected_axis_center_mm": [
+        -56.0,
+        60.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0221,
+      "pass": true
+    },
+    {
+      "wheel": "front_R",
+      "expected_axis_center_mm": [
+        56.0,
+        60.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0,
+      "pass": true
+    },
+    {
+      "wheel": "rear_L",
+      "expected_axis_center_mm": [
+        -56.0,
+        -100.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0221,
+      "pass": true
+    },
+    {
+      "wheel": "rear_R",
+      "expected_axis_center_mm": [
+        56.0,
+        -100.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0,
+      "pass": true
+    }
+  ],
+  "intentional_contact_mm3": [
+    {
+      "category": "steering_stop",
+      "a": "servo_horn",
+      "b": "servo_retainer",
+      "intersection_mm3": 0.2799
+    }
+  ]
+}

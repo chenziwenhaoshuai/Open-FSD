@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>TT-Car 无线遥控</title>
+<style>
+  :root {
+    --bg: #060a0f;
+    --panel: rgba(16, 23, 33, 0.88);
+    --line: rgba(110, 160, 210, 0.16);
+    --text: #e9f2fb;
+    --muted: #7c8da3;
+    --accent: #3ee6b0;
+    --cyan: #3fc6ff;
+    --danger: #ff5d6c;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(800px 500px at 12% -8%, rgba(62, 230, 176, 0.13), transparent 62%),
+      radial-gradient(900px 520px at 92% 108%, rgba(63, 198, 255, 0.13), transparent 62%),
+      var(--bg);
+    padding: 24px clamp(16px, 4vw, 52px) 36px;
+    overflow-x: hidden;
+    user-select: none;
+  }
+  header {
+    max-width: 1180px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(20px, 2.4vw, 28px);
+    letter-spacing: 0.5px;
+    font-weight: 650;
+  }
+  h1 span {
+    background: linear-gradient(90deg, var(--accent), var(--cyan));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.03);
+    font-size: 13px;
+    color: var(--muted);
+    transition: 0.25s;
+  }
+  .dot {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: #5b6a7f;
+    transition: 0.25s;
+  }
+  .status.on { color: var(--text); border-color: rgba(62, 230, 176, 0.4); }
+  .status.on .dot {
+    background: var(--accent);
+    box-shadow: 0 0 12px rgba(62, 230, 176, 0.9);
+    animation: pulse 2s infinite;
+  }
+  .status.off { color: #ffb3ba; border-color: rgba(255, 93, 108, 0.35); }
+  .status.off .dot { background: var(--danger); }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(62, 230, 176, 0.5); }
+    70% { box-shadow: 0 0 0 9px rgba(62, 230, 176, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(62, 230, 176, 0); }
+  }
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 22px;
+  }
+  @media (max-width: 880px) { main { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 26px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+  }
+  .card h2 {
+    margin: 0 0 18px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .joy-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6px 0 10px;
+  }
+  .joy-zone {
+    position: relative;
+    width: min(380px, 82vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    touch-action: none;
+    cursor: grab;
+  }
+  .joy-zone:active { cursor: grabbing; }
+  .joy-base {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(120, 170, 220, 0.2);
+    background:
+      radial-gradient(circle at 50% 38%, rgba(63, 198, 255, 0.08), transparent 60%),
+      radial-gradient(circle at 50% 50%, #111a26 0%, #0a111a 68%, #070c12 100%);
+    box-shadow:
+      inset 0 0 60px rgba(0, 0, 0, 0.6),
+      0 20px 50px rgba(0, 0, 0, 0.45);
+    transition: box-shadow 0.2s, border-color 0.2s;
+  }
+  .joy-zone.active .joy-base {
+    border-color: rgba(62, 230, 176, 0.5);
+    box-shadow:
+      inset 0 0 60px rgba(0, 0, 0, 0.6),
+      0 0 42px rgba(62, 230, 176, 0.16);
+  }
+  .joy-base::before, .joy-base::after {
+    content: "";
+    position: absolute;
+    background: linear-gradient(90deg, transparent, rgba(120, 170, 220, 0.18), transparent);
+  }
+  .joy-base::before { left: 8%; right: 8%; top: 50%; height: 1px; }
+  .joy-base::after { top: 8%; bottom: 8%; left: 50%; width: 1px;
+    background: linear-gradient(180deg, transparent, rgba(120, 170, 220, 0.18), transparent); }
+  .joy-ring {
+    position: absolute;
+    inset: 11%;
+    border-radius: 50%;
+    border: 1px solid rgba(120, 170, 220, 0.12);
+  }
+  .joy-arrows span {
+    position: absolute;
+    color: rgba(150, 190, 225, 0.4);
+    font-size: 15px;
+    line-height: 1;
+  }
+  .joy-arrows .n { top: 8%; left: 50%; transform: translateX(-50%); }
+  .joy-arrows .s { bottom: 8%; left: 50%; transform: translateX(-50%); }
+  .joy-arrows .w { left: 8%; top: 50%; transform: translateY(-50%); }
+  .joy-arrows .e { right: 8%; top: 50%; transform: translateY(-50%); }
+  .knob {
+    position: absolute;
+    left: 50%; top: 50%;
+    width: 30%;
+    aspect-ratio: 1;
+    margin: calc(-15%) 0 0 calc(-15%);
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 38% 32%, rgba(255, 255, 255, 0.5), transparent 42%),
+      linear-gradient(145deg, #2a3f52, #0e1721);
+    border: 1px solid rgba(160, 220, 255, 0.35);
+    box-shadow:
+      0 12px 26px rgba(0, 0, 0, 0.55),
+      0 0 22px rgba(63, 198, 255, 0.12),
+      inset 0 0 16px rgba(63, 198, 255, 0.18);
+    transition: box-shadow 0.2s, border-color 0.2s;
+    will-change: transform;
+  }
+  .joy-zone.active .knob {
+    border-color: rgba(62, 230, 176, 0.65);
+    box-shadow:
+      0 12px 26px rgba(0, 0, 0, 0.55),
+      0 0 30px rgba(62, 230, 176, 0.35),
+      inset 0 0 18px rgba(62, 230, 176, 0.3);
+  }
+  .knob::after {
+    content: "";
+    position: absolute;
+    inset: 38%;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 14px rgba(62, 230, 176, 0.9);
+  }
+  .joy-hint {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 12.5px;
+    text-align: center;
+    line-height: 1.7;
+  }
+  .joy-hint b { color: #bfd3e8; font-weight: 500; }
+  .telemetry { display: flex; flex-direction: column; gap: 16px; }
+  .big-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: rgba(0, 0, 0, 0.22);
+  }
+  .big-status .label { font-size: 12px; color: var(--muted); letter-spacing: 1.5px; }
+  .dir-badge {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--muted);
+    transition: 0.15s;
+  }
+  .dir-badge.fwd { color: var(--accent); text-shadow: 0 0 18px rgba(62, 230, 176, 0.55); }
+  .dir-badge.rev { color: var(--cyan); text-shadow: 0 0 18px rgba(63, 198, 255, 0.5); }
+  .speed-row { display: flex; align-items: baseline; gap: 10px; }
+  .speed-num {
+    font-size: 68px;
+    font-weight: 700;
+    line-height: 0.9;
+    font-variant-numeric: tabular-nums;
+    background: linear-gradient(180deg, #fff, #9fb6d4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .speed-unit { font-size: 13px; color: var(--muted); letter-spacing: 2px; }
+  .bar {
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    overflow: hidden;
+    margin-top: 12px;
+  }
+  .bar > i {
+    display: block;
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--cyan), var(--accent));
+    transition: width 0.08s linear;
+  }
+  .meter {
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: rgba(0, 0, 0, 0.2);
+  }
+  .meter-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 1.2px;
+  }
+  .meter-head strong { font-size: 26px; color: var(--text); font-weight: 650; }
+  .steer-track {
+    position: relative;
+    height: 8px;
+    margin: 14px 2px 8px;
+    border-radius: 999px;
+    background: linear-gradient(90deg,
+      rgba(63, 198, 255, 0.45), rgba(255, 255, 255, 0.1) 50%, rgba(62, 230, 176, 0.45));
+  }
+  .steer-track > i {
+    position: absolute;
+    top: 50%;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 4px solid #16222f;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35);
+    transform: translate(-50%, -50%);
+    left: 50%;
+    transition: left 0.08s linear;
+  }
+  .meter-foot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .actions { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; }
+  .act {
+    padding: 16px 12px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.045);
+    color: var(--text);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .act:hover { background: rgba(255, 255, 255, 0.09); }
+  .act.stop {
+    border-color: rgba(255, 93, 108, 0.5);
+    background: rgba(255, 93, 108, 0.12);
+    color: #ffc2c8;
+  }
+  .act.stop:hover { background: rgba(255, 93, 108, 0.2); }
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    padding-top: 4px;
+    flex-wrap: wrap;
+  }
+  .meta code { color: #a8bdd4; font-family: "Cascadia Mono", Consolas, monospace; }
+  footer {
+    max-width: 1180px;
+    margin: 18px auto 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  footer code {
+    color: #b8c7dd;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 1px 6px;
+    border-radius: 5px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>TT-Car <span>无线遥控</span></h1>
+    <div class="sub">WebSocket 实时控制 · 舵机 70°–110° · DHCP 自动发现</div>
+  </div>
+  <div class="status" id="status"><span class="dot"></span><span id="statusText">连接中</span></div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>摇杆</h2>
+    <div class="joy-wrap">
+      <div class="joy-zone" id="joyZone">
+        <div class="joy-base">
+          <div class="joy-ring"></div>
+          <div class="joy-arrows"><span class="n">▲</span><span class="s">▼</span><span class="w">◀</span><span class="e">▶</span></div>
+          <div class="knob" id="knob"></div>
+        </div>
+      </div>
+      <div class="joy-hint">
+        向上推 <b>前进</b>，向下拉 <b>后退</b>；左右控制转向。<br>
+        松手自动回中停车；也可用 <b>WASD / 方向键</b>，按 <b>空格</b> 急停。
+      </div>
+    </div>
+  </section>
+
+  <section class="card telemetry">
+    <h2>车辆状态</h2>
+    <div class="big-status">
+      <div class="label">MOTION</div>
+      <div class="dir-badge" id="dirBadge">停止</div>
+    </div>
+    <div>
+      <div class="speed-row"><span class="speed-num" id="speedNum">0</span><span class="speed-unit">% 速度</span></div>
+      <div class="bar"><i id="speedBar"></i></div>
+    </div>
+    <div class="meter">
+      <div class="meter-head"><span>转向角</span><strong id="angleNum">90°</strong></div>
+      <div class="steer-track"><i id="steerDot"></i></div>
+      <div class="meter-foot"><span>右 70°</span><span>中 90°</span><span>左 110°</span></div>
+    </div>
+    <div class="actions">
+      <button class="act stop" id="stopBtn">急停 / 停车</button>
+      <button class="act" id="centerBtn">回正</button>
+    </div>
+    <div class="meta">
+      <span>链路 <code id="linkInfo">ws://&lt;车体IP&gt;/ws</code></span>
+      <span id="sendRate">25 Hz</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  控制协议：<code>A&lt;角度 70-110&gt;,T&lt;油门 -100..100&gt;</code>。油门为正值时车辆前进（固件使用 INB 驱动），负值后退。
+  松手自动回中停车；页面每 40ms 发送一次，WiFi 断开时 ESP32 会自动停车。
+</footer>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const statusEl = $("status");
+  const statusText = $("statusText");
+  const joyZone = $("joyZone");
+  const knob = $("knob");
+  const speedNum = $("speedNum");
+  const speedBar = $("speedBar");
+  const angleNum = $("angleNum");
+  const steerDot = $("steerDot");
+  const dirBadge = $("dirBadge");
+  const linkInfo = $("linkInfo");
+  const sendRate = $("sendRate");
+  const stopBtn = $("stopBtn");
+  const centerBtn = $("centerBtn");
+
+  const MIN_ANGLE = 70;
+  const MAX_ANGLE = 110;
+  const DEADZONE = 0.08;
+  const SEND_MS = 40;
+
+  let ws = null;
+  let wsOpen = false;
+  let reconnectTimer = null;
+  let joyActive = false;
+  let activePointer = null;
+  let joyX = 0;
+  let joyY = 0;
+  let keyX = 0;
+  let keyY = 0;
+  let angle = 90;
+  let throttle = 0;
+  let lastSend = 0;
+  let sendCount = 0;
+  let rateTimer = 0;
+
+  function setStatus(mode, text) {
+    statusEl.classList.toggle("on", mode === "on");
+    statusEl.classList.toggle("off", mode === "off");
+    statusText.textContent = text;
+  }
+
+  function shape(v) {
+    if (Math.abs(v) < DEADZONE) return 0;
+    const sign = v < 0 ? -1 : 1;
+    return sign * (Math.abs(v) - DEADZONE) / (1 - DEADZONE);
+  }
+
+  function updateState() {
+    const x = joyActive ? joyX : keyX;
+    const y = joyActive ? joyY : keyY;
+    const sx = shape(x);
+    const sy = shape(y);
+
+    angle = Math.max(MIN_ANGLE, Math.min(MAX_ANGLE, Math.round(90 - sx * 20)));
+    throttle = Math.round(Math.max(-1, Math.min(1, -sy)) * 100);
+    render();
+  }
+
+  function render() {
+    speedNum.textContent = Math.abs(throttle);
+    speedBar.style.width = Math.abs(throttle) + "%";
+    angleNum.textContent = angle + "°";
+    steerDot.style.left = ((angle - MIN_ANGLE) / (MAX_ANGLE - MIN_ANGLE)) * 100 + "%";
+
+    dirBadge.classList.toggle("fwd", throttle > 0);
+    dirBadge.classList.toggle("rev", throttle < 0);
+    dirBadge.textContent = throttle > 0 ? "前进" : throttle < 0 ? "后退" : "停止";
+  }
+
+  function moveKnob(dx, dy) {
+    knob.style.transform = `translate(${dx}px, ${dy}px)`;
+  }
+
+  function joyUpdate(ev) {
+    const rect = joyZone.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const maxR = rect.width * 0.5 - rect.width * 0.15;
+
+    let dx = ev.clientX - cx;
+    let dy = ev.clientY - cy;
+    const dist = Math.hypot(dx, dy);
+    if (dist > maxR) {
+      dx = dx / dist * maxR;
+      dy = dy / dist * maxR;
+    }
+    joyX = dx / maxR;
+    joyY = dy / maxR;
+    moveKnob(dx, dy);
+    updateState();
+  }
+
+  function resetJoy() {
+    joyActive = false;
+    if (activePointer !== null) {
+      try {
+        if (joyZone.hasPointerCapture(activePointer)) {
+          joyZone.releasePointerCapture(activePointer);
+        }
+      } catch (_) {}
+      activePointer = null;
+    }
+    joyX = 0;
+    joyY = 0;
+    joyZone.classList.remove("active");
+    moveKnob(0, 0);
+    updateState();
+  }
+
+  function stopAll() {
+    keyX = 0;
+    keyY = 0;
+    resetJoy();
+    angle = 90;
+    throttle = 0;
+    render();
+    if (wsOpen) ws.send("STOP");
+  }
+
+  joyZone.addEventListener("pointerdown", (ev) => {
+    if (ev.pointerType === "mouse" && ev.buttons !== 1) return;
+    ev.preventDefault();
+    joyActive = true;
+    activePointer = ev.pointerId;
+    joyZone.classList.add("active");
+    joyZone.setPointerCapture(ev.pointerId);
+    joyUpdate(ev);
+  });
+  joyZone.addEventListener("pointermove", (ev) => {
+    if (!joyActive) return;
+    if (ev.pointerType === "mouse" && ev.buttons === 0) {
+      resetJoy();
+      return;
+    }
+    ev.preventDefault();
+    joyUpdate(ev);
+  });
+  joyZone.addEventListener("pointerup", resetJoy);
+  joyZone.addEventListener("pointercancel", resetJoy);
+  joyZone.addEventListener("lostpointercapture", () => {
+    if (joyActive) resetJoy();
+  });
+  window.addEventListener("pointerup", () => {
+    if (joyActive) resetJoy();
+  });
+  window.addEventListener("pointercancel", () => {
+    if (joyActive) resetJoy();
+  });
+  window.addEventListener("blur", () => {
+    if (joyActive) resetJoy();
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden && joyActive) resetJoy();
+  });
+
+  function keySet(ev, down) {
+    switch (ev.key) {
+      case "ArrowUp": case "w": case "W":
+        keyY = down ? -1 : 0;
+        ev.preventDefault(); break;
+      case "ArrowDown": case "s": case "S":
+        keyY = down ? 1 : 0;
+        ev.preventDefault(); break;
+      case "ArrowLeft": case "a": case "A":
+        keyX = down ? -1 : 0;
+        ev.preventDefault(); break;
+      case "ArrowRight": case "d": case "D":
+        keyX = down ? 1 : 0;
+        ev.preventDefault(); break;
+      case " ":
+        if (down) stopAll();
+        ev.preventDefault(); break;
+      default: return;
+    }
+    updateState();
+  }
+  window.addEventListener("keydown", (ev) => keySet(ev, true));
+  window.addEventListener("keyup", (ev) => keySet(ev, false));
+
+  function connect() {
+    clearTimeout(reconnectTimer);
+    const proto = location.protocol === "https:" ? "wss:" : "ws:";
+    try {
+      ws = new WebSocket(`${proto}//${location.host}/ws`);
+    } catch (_) {
+      scheduleReconnect();
+      return;
+    }
+    setStatus("", "连接中");
+
+    ws.onopen = () => {
+      wsOpen = true;
+      setStatus("on", "已连接");
+      linkInfo.textContent = ws.url;
+    };
+    ws.onclose = () => {
+      wsOpen = false;
+      setStatus("off", "已断开 · 重连中");
+      scheduleReconnect();
+    };
+    ws.onerror = () => {
+      if (ws) ws.close();
+    };
+  }
+
+  function scheduleReconnect() {
+    clearTimeout(reconnectTimer);
+    reconnectTimer = setTimeout(connect, 1500);
+  }
+
+  function send() {
+    if (joyActive && activePointer !== null && !joyZone.hasPointerCapture(activePointer)) {
+      resetJoy();
+    }
+    if (!wsOpen || ws.readyState !== WebSocket.OPEN) return;
+    ws.send(`A${angle},T${throttle}`);
+    lastSend = performance.now();
+    sendCount++;
+  }
+
+  setInterval(send, SEND_MS);
+  setInterval(() => {
+    sendRate.textContent = wsOpen ? `${sendCount * 2} Hz` : "—";
+    sendCount = 0;
+  }, 500);
+
+  stopBtn.addEventListener("click", () => {
+    stopAll();
+  });
+
+  centerBtn.addEventListener("click", () => {
+    stopAll();
+    if (wsOpen) ws.send("A90,T0");
+  });
+
+  window.addEventListener("beforeunload", () => {
+    if (wsOpen) {
+      try { ws.send("STOP"); } catch (_) {}
+    }
+  });
+
+  connect();
+  updateState();
+})();
+</script>
+</body>
+</html>

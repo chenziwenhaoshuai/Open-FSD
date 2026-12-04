@@ -1,0 +1,37 @@
+{
+  "deck_footprint_mm": {
+    "width": 168.0,
+    "length": 240.0,
+    "x": [
+      -84.0,
+      84.0
+    ],
+    "y": [
+      -140.0,
+      100.0
+    ]
+  },
+  "deck_bottom_z": 60.0,
+  "wheel_radius": 28.0,
+  "nominal_vertical_clearance_mm": 4.0,
+  "all_states_covered": true,
+  "phone_mount": {
+    "footprint_mm": {
+      "width": 84.8,
+      "depth": 39.0
+    },
+    "fully_on_deck": true,
+    "margins_mm": {
+      "left": 41.6,
+      "right": 41.6,
+      "rear": 115.5,
+      "front": 85.5
+    }
+  },
+  "worst_case_margins_mm": {
+    "left": 6.485,
+    "right": 6.485,
+    "rear": 4.0,
+    "front": 2.485
+  }
+}

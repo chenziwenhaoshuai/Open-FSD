@@ -1,0 +1,6 @@
+build123d
+manifold3d
+numpy
+Pillow
+shapely
+trimesh

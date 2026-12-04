@@ -1,0 +1,427 @@
+[
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "01_front_steer_module_print.stl",
+    "source_file": "01_front_steer_module_print.stl",
+    "part": "01_front_steer_module",
+    "copy": 1,
+    "orientation": "base_down",
+    "print_note": "Flat base on bed; no support.",
+    "bbox_mm": [
+      93.0,
+      60.0,
+      47.0
+    ],
+    "volume_mm3": 25852.98
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "02_servo_retainer_print.stl",
+    "source_file": "02_servo_retainer_print.stl",
+    "part": "02_servo_retainer",
+    "copy": 1,
+    "orientation": "top_down",
+    "print_note": "Flat frame on bed; continuous side rails rise.",
+    "bbox_mm": [
+      26.35,
+      38.0,
+      12.0
+    ],
+    "volume_mm3": 1597.47
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "03_servo_horn_print.stl",
+    "source_file": "03_servo_horn_print.stl",
+    "part": "03_servo_horn",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Flat horn socket and arm; no supports.",
+    "bbox_mm": [
+      9.6,
+      25.0,
+      8.1
+    ],
+    "volume_mm3": 555.29
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "04_steering_tiebar_print.stl",
+    "source_file": "04_steering_tiebar_print.stl",
+    "part": "04_steering_tiebar",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Flat tie bar; no supports.",
+    "bbox_mm": [
+      89.2,
+      7.6,
+      3.0
+    ],
+    "volume_mm3": 1653.41
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "05_knuckle_R_print.stl",
+    "source_file": "05_knuckle_R_print.stl",
+    "part": "05_knuckle_R",
+    "copy": 1,
+    "orientation": "upright",
+    "print_note": "Kingpin barrel vertical; continuous wheel spindle; local support under axle if needed.",
+    "bbox_mm": [
+      31.79,
+      30.0,
+      23.2
+    ],
+    "volume_mm3": 3450.93
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "06_knuckle_L_print.stl",
+    "source_file": "06_knuckle_L_print.stl",
+    "part": "06_knuckle_L",
+    "copy": 1,
+    "orientation": "upright",
+    "print_note": "Kingpin barrel vertical; continuous wheel spindle; local support under axle if needed.",
+    "bbox_mm": [
+      31.79,
+      30.0,
+      23.2
+    ],
+    "volume_mm3": 3450.93
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "07_kingpin_cap_x1_print.stl",
+    "source_file": "07_kingpin_cap_x1_print.stl",
+    "part": "07_kingpin_cap",
+    "copy": 1,
+    "orientation": "pin_up",
+    "print_note": "Flange on bed; tapered retaining pin rises; no support.",
+    "bbox_mm": [
+      12.0,
+      12.0,
+      7.2
+    ],
+    "volume_mm3": 285.03
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "07_kingpin_cap_x2_print.stl",
+    "source_file": "07_kingpin_cap_x2_print.stl",
+    "part": "07_kingpin_cap",
+    "copy": 2,
+    "orientation": "pin_up",
+    "print_note": "Flange on bed; tapered retaining pin rises; no support.",
+    "bbox_mm": [
+      12.0,
+      12.0,
+      7.2
+    ],
+    "volume_mm3": 285.03
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "17_wheel_hub_front_x1_print.stl",
+    "source_file": "17_wheel_hub_x1_print.stl",
+    "part": "17_wheel_hub",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Hub axis vertical; closed body; no supports.",
+    "bbox_mm": [
+      14.79,
+      14.32,
+      10.0
+    ],
+    "volume_mm3": 1028.01
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "17_wheel_hub_front_x2_print.stl",
+    "source_file": "17_wheel_hub_x2_print.stl",
+    "part": "17_wheel_hub",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Hub axis vertical; closed body; no supports.",
+    "bbox_mm": [
+      14.79,
+      14.32,
+      10.0
+    ],
+    "volume_mm3": 1028.01
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "18_wheel_rim_front_x1_print.stl",
+    "source_file": "18_wheel_rim_x1_print.stl",
+    "part": "18_wheel_rim",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Closed outer face on bed; three vertical through-holes; no support.",
+    "bbox_mm": [
+      48.28,
+      48.29,
+      16.0
+    ],
+    "volume_mm3": 12582.1
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "18_wheel_rim_front_x2_print.stl",
+    "source_file": "18_wheel_rim_x2_print.stl",
+    "part": "18_wheel_rim",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Closed outer face on bed; three vertical through-holes; no support.",
+    "bbox_mm": [
+      48.28,
+      48.29,
+      16.0
+    ],
+    "volume_mm3": 12582.1
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "19_tire_tpu_front_x1_print.stl",
+    "source_file": "19_tire_tpu_x1_print.stl",
+    "part": "19_tire_tpu",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Simple solid ring; no overhangs or supports.",
+    "bbox_mm": [
+      55.98,
+      55.99,
+      18.0
+    ],
+    "volume_mm3": 11749.73
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "19_tire_tpu_front_x2_print.stl",
+    "source_file": "19_tire_tpu_x2_print.stl",
+    "part": "19_tire_tpu",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Simple solid ring; no overhangs or supports.",
+    "bbox_mm": [
+      55.98,
+      55.99,
+      18.0
+    ],
+    "volume_mm3": 11749.73
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "25_lock_pin_front_x1_print.stl",
+    "source_file": "25_lock_pin_x1_print.stl",
+    "part": "25_lock_pin",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "25_lock_pin_front_x2_print.stl",
+    "source_file": "25_lock_pin_x2_print.stl",
+    "part": "25_lock_pin",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "25_lock_pin_front_x3_print.stl",
+    "source_file": "25_lock_pin_x3_print.stl",
+    "part": "25_lock_pin",
+    "copy": 3,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "25_lock_pin_front_x4_print.stl",
+    "source_file": "25_lock_pin_x4_print.stl",
+    "part": "25_lock_pin",
+    "copy": 4,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "25_lock_pin_front_x5_print.stl",
+    "source_file": "25_lock_pin_x5_print.stl",
+    "part": "25_lock_pin",
+    "copy": 5,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "25_lock_pin_front_x6_print.stl",
+    "source_file": "25_lock_pin_x6_print.stl",
+    "part": "25_lock_pin",
+    "copy": 6,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "26_wheel_lock_pin_front_x1_print.stl",
+    "source_file": "26_wheel_lock_pin_x1_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Square wheel T-pin lying flat; no support.",
+    "bbox_mm": [
+      14.0,
+      10.0,
+      3.2
+    ],
+    "volume_mm3": 164.61
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "26_wheel_lock_pin_front_x2_print.stl",
+    "source_file": "26_wheel_lock_pin_x2_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Square wheel T-pin lying flat; no support.",
+    "bbox_mm": [
+      14.0,
+      10.0,
+      3.2
+    ],
+    "volume_mm3": 164.61
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "27_steering_lock_pin_front_x1_print.stl",
+    "source_file": "27_steering_lock_pin_x1_print.stl",
+    "part": "27_steering_lock_pin",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Square steering T-pin lying flat; no support.",
+    "bbox_mm": [
+      6.0,
+      5.4,
+      2.6
+    ],
+    "volume_mm3": 52.42
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "27_steering_lock_pin_front_x2_print.stl",
+    "source_file": "27_steering_lock_pin_x2_print.stl",
+    "part": "27_steering_lock_pin",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Square steering T-pin lying flat; no support.",
+    "bbox_mm": [
+      6.0,
+      5.4,
+      2.6
+    ],
+    "volume_mm3": 52.42
+  },
+  {
+    "module": "01_front_axle",
+    "module_label": "前轴模块",
+    "module_description": "前转向模块、舵机固定件、横拉杆、左右转向节和两个前轮。",
+    "file": "27_steering_lock_pin_front_x3_print.stl",
+    "source_file": "27_steering_lock_pin_x3_print.stl",
+    "part": "27_steering_lock_pin",
+    "copy": 3,
+    "orientation": "flat",
+    "print_note": "Square steering T-pin lying flat; no support.",
+    "bbox_mm": [
+      6.0,
+      5.4,
+      2.6
+    ],
+    "volume_mm3": 52.42
+  }
+]

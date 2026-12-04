@@ -1,0 +1,1288 @@
+{
+  "nozzle_mm": 0.4,
+  "minimum_detail_rule_mm": 0.8,
+  "retention_strategy": {
+    "deck": "4 flush square T pins, two per axle module",
+    "servo_retainer": "4 square T pins into module bosses",
+    "steering_tiebar": "3 closed holes retained by 3 vertical square T pins",
+    "kingpin": "solid flange with tapered pull-out pin",
+    "wheels": "4 square axle-end T pins",
+    "pinion": "Open hex end; separate square-shank cap provides axial retention",
+    "rear_axle": "Uniform 8 mm envelope through closed bearings; two D thrust rings",
+    "idler_posts": "Two solid flange-down printed posts",
+    "phone_holder": "Two square posts locked by two flat T keys",
+    "flexural_c_clips": 0
+  },
+  "all_features_pass": true,
+  "all_meshes_single_positive_solid": true,
+  "mesh_sets": [
+    {
+      "root": "assembly STL",
+      "count": 33,
+      "failures": [],
+      "records": [
+        {
+          "file": "outputs_v2/stl/01_front_steer_module.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 25852.976
+        },
+        {
+          "file": "outputs_v2/stl/02_servo_retainer.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1597.474
+        },
+        {
+          "file": "outputs_v2/stl/03_servo_horn.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 555.291
+        },
+        {
+          "file": "outputs_v2/stl/04_steering_tiebar.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1653.406
+        },
+        {
+          "file": "outputs_v2/stl/05_knuckle_R.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 3450.926
+        },
+        {
+          "file": "outputs_v2/stl/06_knuckle_L.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 3450.926
+        },
+        {
+          "file": "outputs_v2/stl/07_kingpin_cap.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 285.032
+        },
+        {
+          "file": "outputs_v2/stl/08_rear_drive_module.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 66888.371
+        },
+        {
+          "file": "outputs_v2/stl/09_motor_clip_front.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1501.01
+        },
+        {
+          "file": "outputs_v2/stl/10_motor_clip_rear.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1767.142
+        },
+        {
+          "file": "outputs_v2/stl/11_gearbox_cover.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 5777.229
+        },
+        {
+          "file": "outputs_v2/stl/12_motor_coupler.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1677.163
+        },
+        {
+          "file": "outputs_v2/stl/13_pinion_12t.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 555.885
+        },
+        {
+          "file": "outputs_v2/stl/14_idler_24t.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2483.815
+        },
+        {
+          "file": "outputs_v2/stl/15_axle_gear_24t.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2655.372
+        },
+        {
+          "file": "outputs_v2/stl/16_rear_axle.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 6129.128
+        },
+        {
+          "file": "outputs_v2/stl/17_wheel_hub.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/stl/18_wheel_rim.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/stl/19_tire_tpu.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/stl/20_top_deck.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 193220.604
+        },
+        {
+          "file": "outputs_v2/stl/21_gearbox_pin.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 122.88
+        },
+        {
+          "file": "outputs_v2/stl/22_fit_gauge.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 17683.33
+        },
+        {
+          "file": "outputs_v2/stl/23_phone_holder.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 46144.611
+        },
+        {
+          "file": "outputs_v2/stl/24_phone_post.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 909.819
+        },
+        {
+          "file": "outputs_v2/stl/25_lock_pin.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl/26_wheel_lock_pin.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/stl/27_steering_lock_pin.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 52.416
+        },
+        {
+          "file": "outputs_v2/stl/28_phone_lock_pin.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 117.76
+        },
+        {
+          "file": "outputs_v2/stl/29_gear_post.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 212.187
+        },
+        {
+          "file": "outputs_v2/stl/30_pinion_cap.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 109.427
+        },
+        {
+          "file": "outputs_v2/stl/31_rear_axle_spacer.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 181.048
+        },
+        {
+          "file": "outputs_v2/stl/90_reference_bambu_tt.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 24428.886
+        },
+        {
+          "file": "outputs_v2/stl/91_reference_sg90.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 6368.692
+        }
+      ]
+    },
+    {
+      "root": "oriented print STL",
+      "count": 58,
+      "failures": [],
+      "records": [
+        {
+          "file": "outputs_v2/stl_print/01_front_steer_module_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 25852.976
+        },
+        {
+          "file": "outputs_v2/stl_print/02_servo_retainer_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1597.474
+        },
+        {
+          "file": "outputs_v2/stl_print/03_servo_horn_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 555.291
+        },
+        {
+          "file": "outputs_v2/stl_print/04_steering_tiebar_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1653.406
+        },
+        {
+          "file": "outputs_v2/stl_print/05_knuckle_R_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 3450.926
+        },
+        {
+          "file": "outputs_v2/stl_print/06_knuckle_L_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 3450.926
+        },
+        {
+          "file": "outputs_v2/stl_print/07_kingpin_cap_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 285.032
+        },
+        {
+          "file": "outputs_v2/stl_print/07_kingpin_cap_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 285.032
+        },
+        {
+          "file": "outputs_v2/stl_print/08_rear_drive_module_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 66888.371
+        },
+        {
+          "file": "outputs_v2/stl_print/09_motor_clip_front_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1501.01
+        },
+        {
+          "file": "outputs_v2/stl_print/10_motor_clip_rear_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1767.142
+        },
+        {
+          "file": "outputs_v2/stl_print/11_gearbox_cover_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 5777.229
+        },
+        {
+          "file": "outputs_v2/stl_print/12_motor_coupler_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1677.163
+        },
+        {
+          "file": "outputs_v2/stl_print/13_pinion_12t_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 555.885
+        },
+        {
+          "file": "outputs_v2/stl_print/14_idler_24t_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2483.815
+        },
+        {
+          "file": "outputs_v2/stl_print/14_idler_24t_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2483.815
+        },
+        {
+          "file": "outputs_v2/stl_print/15_axle_gear_24t_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2655.372
+        },
+        {
+          "file": "outputs_v2/stl_print/16_rear_axle_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 6129.128
+        },
+        {
+          "file": "outputs_v2/stl_print/17_wheel_hub_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/stl_print/17_wheel_hub_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/stl_print/17_wheel_hub_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/stl_print/17_wheel_hub_x4_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/stl_print/18_wheel_rim_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/stl_print/18_wheel_rim_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/stl_print/18_wheel_rim_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/stl_print/18_wheel_rim_x4_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/stl_print/19_tire_tpu_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/stl_print/19_tire_tpu_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/stl_print/19_tire_tpu_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/stl_print/19_tire_tpu_x4_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/stl_print/20_top_deck_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 193220.604
+        },
+        {
+          "file": "outputs_v2/stl_print/21_gearbox_pin_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 122.88
+        },
+        {
+          "file": "outputs_v2/stl_print/22_fit_gauge_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 17683.33
+        },
+        {
+          "file": "outputs_v2/stl_print/23_phone_holder_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 46144.611
+        },
+        {
+          "file": "outputs_v2/stl_print/24_phone_post_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 909.819
+        },
+        {
+          "file": "outputs_v2/stl_print/24_phone_post_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 909.819
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x4_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x5_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x6_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x7_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/25_lock_pin_x8_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/stl_print/26_wheel_lock_pin_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/stl_print/26_wheel_lock_pin_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/stl_print/26_wheel_lock_pin_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/stl_print/26_wheel_lock_pin_x4_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/stl_print/27_steering_lock_pin_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 52.416
+        },
+        {
+          "file": "outputs_v2/stl_print/27_steering_lock_pin_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 52.416
+        },
+        {
+          "file": "outputs_v2/stl_print/27_steering_lock_pin_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 52.416
+        },
+        {
+          "file": "outputs_v2/stl_print/28_phone_lock_pin_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 117.76
+        },
+        {
+          "file": "outputs_v2/stl_print/28_phone_lock_pin_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 117.76
+        },
+        {
+          "file": "outputs_v2/stl_print/29_gear_post_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 212.187
+        },
+        {
+          "file": "outputs_v2/stl_print/29_gear_post_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 212.187
+        },
+        {
+          "file": "outputs_v2/stl_print/30_pinion_cap_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 109.427
+        },
+        {
+          "file": "outputs_v2/stl_print/31_rear_axle_spacer_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 181.048
+        },
+        {
+          "file": "outputs_v2/stl_print/31_rear_axle_spacer_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 181.048
+        }
+      ]
+    },
+    {
+      "root": "module print copy",
+      "count": 58,
+      "failures": [],
+      "records": [
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/01_front_steer_module_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 25852.976
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/02_servo_retainer_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1597.474
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/03_servo_horn_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 555.291
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/04_steering_tiebar_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1653.406
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/05_knuckle_R_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 3450.926
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/06_knuckle_L_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 3450.926
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/07_kingpin_cap_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 285.032
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/07_kingpin_cap_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 285.032
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/17_wheel_hub_front_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/17_wheel_hub_front_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/18_wheel_rim_front_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/18_wheel_rim_front_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/19_tire_tpu_front_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/19_tire_tpu_front_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/25_lock_pin_front_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/25_lock_pin_front_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/25_lock_pin_front_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/25_lock_pin_front_x4_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/25_lock_pin_front_x5_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/25_lock_pin_front_x6_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/26_wheel_lock_pin_front_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/26_wheel_lock_pin_front_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/27_steering_lock_pin_front_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 52.416
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/27_steering_lock_pin_front_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 52.416
+        },
+        {
+          "file": "outputs_v2/print_modules/01_front_axle/27_steering_lock_pin_front_x3_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 52.416
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/08_rear_drive_module_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 66888.371
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/09_motor_clip_front_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1501.01
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/10_motor_clip_rear_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1767.142
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/11_gearbox_cover_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 5777.229
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/12_motor_coupler_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1677.163
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/13_pinion_12t_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 555.885
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/14_idler_24t_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2483.815
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/14_idler_24t_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2483.815
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/15_axle_gear_24t_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 2655.372
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/16_rear_axle_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 6129.128
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/17_wheel_hub_rear_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/17_wheel_hub_rear_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 1028.014
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/18_wheel_rim_rear_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/18_wheel_rim_rear_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 12582.101
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/19_tire_tpu_rear_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/19_tire_tpu_rear_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 11749.726
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/21_gearbox_pin_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 122.88
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/25_lock_pin_rear_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/25_lock_pin_rear_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 148.48
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/26_wheel_lock_pin_rear_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/26_wheel_lock_pin_rear_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 164.608
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/29_gear_post_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 212.187
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/29_gear_post_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 212.187
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/30_pinion_cap_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 109.427
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/31_rear_axle_spacer_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 181.048
+        },
+        {
+          "file": "outputs_v2/print_modules/02_rear_axle/31_rear_axle_spacer_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 181.048
+        },
+        {
+          "file": "outputs_v2/print_modules/03_other/20_top_deck_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 193220.604
+        },
+        {
+          "file": "outputs_v2/print_modules/03_other/22_fit_gauge_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 17683.33
+        },
+        {
+          "file": "outputs_v2/print_modules/03_other/23_phone_holder_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 46144.611
+        },
+        {
+          "file": "outputs_v2/print_modules/03_other/24_phone_post_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 909.819
+        },
+        {
+          "file": "outputs_v2/print_modules/03_other/24_phone_post_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 909.819
+        },
+        {
+          "file": "outputs_v2/print_modules/03_other/28_phone_lock_pin_x1_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 117.76
+        },
+        {
+          "file": "outputs_v2/print_modules/03_other/28_phone_lock_pin_x2_print.stl",
+          "components": 1,
+          "single_positive_solid": true,
+          "watertight": true,
+          "volume_mm3": 117.76
+        }
+      ]
+    }
+  ],
+  "printed_feature_register": [
+    {
+      "feature": "square_t_pin_section",
+      "value_mm": 3.2,
+      "passes_0_8mm_rule": true,
+      "purpose": "Common square pin section"
+    },
+    {
+      "feature": "t_pin_head_thickness",
+      "value_mm": 1.8,
+      "passes_0_8mm_rule": true,
+      "purpose": "Wheel and steering T-pin head thickness"
+    },
+    {
+      "feature": "deck_pin_seat_thickness",
+      "value_mm": 2.0,
+      "passes_0_8mm_rule": true,
+      "purpose": "Material under the flush deck T-pin head"
+    },
+    {
+      "feature": "servo_retainer_pin_boss_wall",
+      "value_mm": 1.0,
+      "passes_0_8mm_rule": true,
+      "purpose": "Boss material around retainer square hole"
+    },
+    {
+      "feature": "kingpin_cap_pin_diameter",
+      "value_mm": 3.3,
+      "passes_0_8mm_rule": true,
+      "purpose": "Tapered kingpin retaining pin"
+    },
+    {
+      "feature": "wheel_t_pin_head",
+      "value_mm": 14.0,
+      "passes_0_8mm_rule": true,
+      "purpose": "Wheel T-pin head width"
+    },
+    {
+      "feature": "steering_lock_pin_shaft",
+      "value_mm": 2.6,
+      "passes_0_8mm_rule": true,
+      "purpose": "Tie-bar retaining T-pin square section"
+    },
+    {
+      "feature": "servo_horn_relief_notch_width",
+      "value_mm": 0.9,
+      "passes_0_8mm_rule": true,
+      "purpose": "Shallow non-splitting outer relief notch"
+    },
+    {
+      "feature": "servo_horn_socket_wall",
+      "value_mm": 1.45,
+      "passes_0_8mm_rule": true,
+      "purpose": "Continuous inner wall behind shallow relief notches"
+    },
+    {
+      "feature": "motor_coupler_socket_wall",
+      "value_mm": 2.9,
+      "passes_0_8mm_rule": true,
+      "purpose": "Socket wall outside the 5.6 mm D bore"
+    },
+    {
+      "feature": "motor_coupler_neck_diameter",
+      "value_mm": 8.8,
+      "passes_0_8mm_rule": true,
+      "purpose": "Continuous transition at the pinion end"
+    },
+    {
+      "feature": "motor_coupler_retaining_lip",
+      "value_mm": 0.81,
+      "passes_0_8mm_rule": true,
+      "purpose": "Radial stop outside the 5.0 mm hex shaft"
+    },
+    {
+      "feature": "pinion_cap_shank_section",
+      "value_mm": 2.3,
+      "passes_0_8mm_rule": true,
+      "purpose": "Removable square-shank pinion retainer"
+    },
+    {
+      "feature": "gearbox_post_tip_diameter",
+      "value_mm": 3.7,
+      "passes_0_8mm_rule": true,
+      "purpose": "Separate solid idler post tip"
+    },
+    {
+      "feature": "rear_axle_spacer_wall",
+      "value_mm": 1.2,
+      "passes_0_8mm_rule": true,
+      "purpose": "Double-D thrust-ring radial wall"
+    },
+    {
+      "feature": "phone_post_side_wall",
+      "value_mm": 3.35,
+      "passes_0_8mm_rule": true,
+      "purpose": "Material each side of the phone-post lock hole"
+    },
+    {
+      "feature": "gearbox_fin_hole_side_wall",
+      "value_mm": 1.0,
+      "passes_0_8mm_rule": true,
+      "purpose": "Material between pin hole and fin side"
+    },
+    {
+      "feature": "top_deck_edge_chamfer",
+      "value_mm": 0.8,
+      "passes_0_8mm_rule": true,
+      "purpose": "Cosmetic and print-friendly chamfer"
+    },
+    {
+      "feature": "minimum_structural_wall",
+      "value_mm": 2.0,
+      "passes_0_8mm_rule": true,
+      "purpose": "Minimum non-compliant printed wall"
+    }
+  ],
+  "compliant_fit_exceptions": [
+    {
+      "feature": "deck_lock_pin_nominal_fit",
+      "value_mm": 0.0,
+      "purpose": "Line-to-line; real print expansion supplies retention",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "servo_retainer_pin_nominal_fit",
+      "value_mm": 0.0,
+      "purpose": "Line-to-line; real print expansion supplies retention",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "wheel_lock_pin_nominal_fit",
+      "value_mm": 0.0,
+      "purpose": "Line-to-line; real print expansion supplies retention",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "kingpin_cap_pin_nominal_fit",
+      "value_mm": 0.0,
+      "purpose": "Line-to-line; real print expansion supplies retention",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "steering_lock_pin_nominal_fit",
+      "value_mm": 0.0,
+      "purpose": "Line-to-line; real print expansion supplies retention",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "servo_horn_spline_nominal_fit",
+      "value_mm": 0.0,
+      "purpose": "Line-to-line hub; expansion supplies grip",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "gearbox_cover_t_pin_fit",
+      "value_mm": 0.0,
+      "purpose": "Square light fit; expansion supplies hold",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "phone_post_square_fit",
+      "value_mm": 0.28,
+      "purpose": "Per-side clearance in the copied holder",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "motor_coupler_d_bore_clearance",
+      "value_mm": 0.1,
+      "purpose": "Nominal clearance to TT output shaft",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "motor_clip_peg_clearance",
+      "value_mm": 0.05,
+      "purpose": "Nominal clearance before print expansion",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "tire_bead_interference",
+      "value_mm": 0.15,
+      "purpose": "TPU tire press fit",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    },
+    {
+      "feature": "turning_and_sliding_clearances",
+      "value_mm": 0.3,
+      "purpose": "Intentional running clearance",
+      "classification": "compliant fit / interference, not an isolated printed wall"
+    }
+  ],
+  "pinion_installation": {
+    "path_max_radius_mm": 2.8868,
+    "pinion_bore_circumradius_mm": 3.0022,
+    "radial_clearance_mm": 0.1155,
+    "pass": true,
+    "retention": "Open hex path; separate square-shank pinion cap retains the gear."
+  },
+  "rear_axle_installation": {
+    "max_radius_mm": 4.0,
+    "bearing_hole_radius_mm": 4.15,
+    "radial_clearance_mm": 0.15,
+    "pass": true,
+    "retention": "One-piece axle is uniform; two double-D thrust rings locate it through the closed bearing holes."
+  }
+}

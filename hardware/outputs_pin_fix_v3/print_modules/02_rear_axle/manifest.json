@@ -1,0 +1,42 @@
+[
+  {
+    "file": "21_gearbox_pin_x1_print.stl",
+    "part": "21_gearbox_pin",
+    "copy": 1,
+    "label": "齿轮箱盖销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "25_lock_pin_x7_print.stl",
+    "part": "25_lock_pin",
+    "copy": 7,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "25_lock_pin_x8_print.stl",
+    "part": "25_lock_pin",
+    "copy": 8,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "26_wheel_lock_pin_x3_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 3,
+    "label": "轮轴端销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；T 头加宽至 24 mm，轴端伸入至距孔底约 0.1 mm。"
+  },
+  {
+    "file": "26_wheel_lock_pin_x4_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 4,
+    "label": "轮轴端销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；T 头加宽至 24 mm，轴端伸入至距孔底约 0.1 mm。"
+  }
+]

@@ -1,0 +1,1176 @@
+{
+  "pinion_cycle_deg": 30.0,
+  "ratio": 2.0,
+  "clear": true,
+  "checks": [
+    {
+      "pinion_angle_deg": 0.0,
+      "checks": [
+        {
+          "category": "gear_mesh",
+          "a": "pinion",
+          "b": "idler_1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_1",
+          "b": "idler_2",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_2",
+          "b": "axle_gear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pinion_angle_deg": 5.0,
+      "checks": [
+        {
+          "category": "gear_mesh",
+          "a": "pinion",
+          "b": "idler_1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_1",
+          "b": "idler_2",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_2",
+          "b": "axle_gear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pinion_angle_deg": 10.0,
+      "checks": [
+        {
+          "category": "gear_mesh",
+          "a": "pinion",
+          "b": "idler_1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_1",
+          "b": "idler_2",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_2",
+          "b": "axle_gear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pinion_angle_deg": 15.0,
+      "checks": [
+        {
+          "category": "gear_mesh",
+          "a": "pinion",
+          "b": "idler_1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_1",
+          "b": "idler_2",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_2",
+          "b": "axle_gear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pinion_angle_deg": 20.0,
+      "checks": [
+        {
+          "category": "gear_mesh",
+          "a": "pinion",
+          "b": "idler_1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_1",
+          "b": "idler_2",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_2",
+          "b": "axle_gear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pinion_angle_deg": 25.0,
+      "checks": [
+        {
+          "category": "gear_mesh",
+          "a": "pinion",
+          "b": "idler_1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_1",
+          "b": "idler_2",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_2",
+          "b": "axle_gear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "pinion_angle_deg": 30.0,
+      "checks": [
+        {
+          "category": "gear_mesh",
+          "a": "pinion",
+          "b": "idler_1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_1",
+          "b": "idler_2",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_mesh",
+          "a": "idler_2",
+          "b": "axle_gear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "pinion",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_1",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "idler_2",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "rear_module",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "gearbox_cover",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "reference_tt",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_front",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "motor_clip_rear",
+          "intersection_mm3": 0.0
+        },
+        {
+          "category": "gear_to_housing",
+          "a": "axle_gear",
+          "b": "top_deck",
+          "intersection_mm3": 0.0
+        }
+      ]
+    }
+  ]
+}

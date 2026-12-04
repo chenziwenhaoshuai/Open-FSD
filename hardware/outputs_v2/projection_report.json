@@ -1,0 +1,705 @@
+{
+  "deck_footprint_mm": {
+    "width": 168.0,
+    "length": 240.0,
+    "x": [
+      -84.0,
+      84.0
+    ],
+    "y": [
+      -140.0,
+      100.0
+    ]
+  },
+  "deck_bottom_z": 60.0,
+  "wheel_radius": 28.0,
+  "nominal_vertical_clearance_mm": 4.0,
+  "all_states_covered": true,
+  "phone_mount": {
+    "footprint_mm": {
+      "width": 84.8,
+      "depth": 39.0
+    },
+    "fully_on_deck": true,
+    "margins_mm": {
+      "left": 41.6,
+      "right": 41.6,
+      "rear": 115.5,
+      "front": 85.5
+    }
+  },
+  "worst_case_margins_mm": {
+    "left": 6.485,
+    "right": 6.485,
+    "rear": 4.0,
+    "front": 2.485
+  },
+  "records": [
+    {
+      "steer_deg": -90,
+      "lower_min_xy": [
+        -67.994,
+        -136.0
+      ],
+      "lower_max_xy": [
+        67.994,
+        88.0
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 16.006,
+        "right": 16.006,
+        "rear": 4.0,
+        "front": 12.0
+      }
+    },
+    {
+      "steer_deg": -85,
+      "lower_min_xy": [
+        -70.067,
+        -136.0
+      ],
+      "lower_max_xy": [
+        70.067,
+        88.0
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 13.933,
+        "right": 13.933,
+        "rear": 4.0,
+        "front": 12.0
+      }
+    },
+    {
+      "steer_deg": -80,
+      "lower_min_xy": [
+        -71.91,
+        -136.0
+      ],
+      "lower_max_xy": [
+        71.91,
+        89.481
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 12.09,
+        "right": 12.09,
+        "rear": 4.0,
+        "front": 10.519
+      }
+    },
+    {
+      "steer_deg": -75,
+      "lower_min_xy": [
+        -73.511,
+        -136.0
+      ],
+      "lower_max_xy": [
+        73.511,
+        91.394
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 10.489,
+        "right": 10.489,
+        "rear": 4.0,
+        "front": 8.606
+      }
+    },
+    {
+      "steer_deg": -70,
+      "lower_min_xy": [
+        -74.857,
+        -136.0
+      ],
+      "lower_max_xy": [
+        74.857,
+        93.067
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 9.143,
+        "right": 9.143,
+        "rear": 4.0,
+        "front": 6.933
+      }
+    },
+    {
+      "steer_deg": -65,
+      "lower_min_xy": [
+        -75.937,
+        -136.0
+      ],
+      "lower_max_xy": [
+        75.937,
+        94.489
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 8.063,
+        "right": 8.063,
+        "rear": 4.0,
+        "front": 5.511
+      }
+    },
+    {
+      "steer_deg": -60,
+      "lower_min_xy": [
+        -76.744,
+        -136.0
+      ],
+      "lower_max_xy": [
+        76.744,
+        95.648
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 7.256,
+        "right": 7.256,
+        "rear": 4.0,
+        "front": 4.352
+      }
+    },
+    {
+      "steer_deg": -55,
+      "lower_min_xy": [
+        -77.271,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.271,
+        96.536
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.729,
+        "right": 6.729,
+        "rear": 4.0,
+        "front": 3.464
+      }
+    },
+    {
+      "steer_deg": -50,
+      "lower_min_xy": [
+        -77.515,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.515,
+        97.146
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.485,
+        "right": 6.485,
+        "rear": 4.0,
+        "front": 2.854
+      }
+    },
+    {
+      "steer_deg": -45,
+      "lower_min_xy": [
+        -77.473,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.473,
+        97.473
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.527,
+        "right": 6.527,
+        "rear": 4.0,
+        "front": 2.527
+      }
+    },
+    {
+      "steer_deg": -40,
+      "lower_min_xy": [
+        -77.146,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.146,
+        97.515
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.854,
+        "right": 6.854,
+        "rear": 4.0,
+        "front": 2.485
+      }
+    },
+    {
+      "steer_deg": -35,
+      "lower_min_xy": [
+        -76.536,
+        -136.0
+      ],
+      "lower_max_xy": [
+        76.536,
+        97.271
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 7.464,
+        "right": 7.464,
+        "rear": 4.0,
+        "front": 2.729
+      }
+    },
+    {
+      "steer_deg": -30,
+      "lower_min_xy": [
+        -75.648,
+        -136.0
+      ],
+      "lower_max_xy": [
+        75.648,
+        96.744
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 8.352,
+        "right": 8.352,
+        "rear": 4.0,
+        "front": 3.256
+      }
+    },
+    {
+      "steer_deg": -25,
+      "lower_min_xy": [
+        -74.489,
+        -136.0
+      ],
+      "lower_max_xy": [
+        74.489,
+        95.937
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 9.511,
+        "right": 9.511,
+        "rear": 4.0,
+        "front": 4.063
+      }
+    },
+    {
+      "steer_deg": -20,
+      "lower_min_xy": [
+        -73.067,
+        -136.0
+      ],
+      "lower_max_xy": [
+        73.067,
+        94.857
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 10.933,
+        "right": 10.933,
+        "rear": 4.0,
+        "front": 5.143
+      }
+    },
+    {
+      "steer_deg": -15,
+      "lower_min_xy": [
+        -71.394,
+        -136.0
+      ],
+      "lower_max_xy": [
+        71.394,
+        93.511
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 12.606,
+        "right": 12.606,
+        "rear": 4.0,
+        "front": 6.489
+      }
+    },
+    {
+      "steer_deg": -10,
+      "lower_min_xy": [
+        -69.481,
+        -136.0
+      ],
+      "lower_max_xy": [
+        69.481,
+        91.91
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 14.519,
+        "right": 14.519,
+        "rear": 4.0,
+        "front": 8.09
+      }
+    },
+    {
+      "steer_deg": -5,
+      "lower_min_xy": [
+        -67.345,
+        -136.0
+      ],
+      "lower_max_xy": [
+        67.345,
+        90.067
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 16.655,
+        "right": 16.655,
+        "rear": 4.0,
+        "front": 9.933
+      }
+    },
+    {
+      "steer_deg": 0,
+      "lower_min_xy": [
+        -65.0,
+        -136.0
+      ],
+      "lower_max_xy": [
+        65.0,
+        88.0
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 19.0,
+        "right": 19.0,
+        "rear": 4.0,
+        "front": 12.0
+      }
+    },
+    {
+      "steer_deg": 5,
+      "lower_min_xy": [
+        -67.345,
+        -136.0
+      ],
+      "lower_max_xy": [
+        67.345,
+        90.067
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 16.655,
+        "right": 16.655,
+        "rear": 4.0,
+        "front": 9.933
+      }
+    },
+    {
+      "steer_deg": 10,
+      "lower_min_xy": [
+        -69.481,
+        -136.0
+      ],
+      "lower_max_xy": [
+        69.481,
+        91.91
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 14.519,
+        "right": 14.519,
+        "rear": 4.0,
+        "front": 8.09
+      }
+    },
+    {
+      "steer_deg": 15,
+      "lower_min_xy": [
+        -71.394,
+        -136.0
+      ],
+      "lower_max_xy": [
+        71.394,
+        93.511
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 12.606,
+        "right": 12.606,
+        "rear": 4.0,
+        "front": 6.489
+      }
+    },
+    {
+      "steer_deg": 20,
+      "lower_min_xy": [
+        -73.067,
+        -136.0
+      ],
+      "lower_max_xy": [
+        73.067,
+        94.857
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 10.933,
+        "right": 10.933,
+        "rear": 4.0,
+        "front": 5.143
+      }
+    },
+    {
+      "steer_deg": 25,
+      "lower_min_xy": [
+        -74.489,
+        -136.0
+      ],
+      "lower_max_xy": [
+        74.489,
+        95.937
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 9.511,
+        "right": 9.511,
+        "rear": 4.0,
+        "front": 4.063
+      }
+    },
+    {
+      "steer_deg": 30,
+      "lower_min_xy": [
+        -75.648,
+        -136.0
+      ],
+      "lower_max_xy": [
+        75.648,
+        96.744
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 8.352,
+        "right": 8.352,
+        "rear": 4.0,
+        "front": 3.256
+      }
+    },
+    {
+      "steer_deg": 35,
+      "lower_min_xy": [
+        -76.536,
+        -136.0
+      ],
+      "lower_max_xy": [
+        76.536,
+        97.271
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 7.464,
+        "right": 7.464,
+        "rear": 4.0,
+        "front": 2.729
+      }
+    },
+    {
+      "steer_deg": 40,
+      "lower_min_xy": [
+        -77.146,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.146,
+        97.515
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.854,
+        "right": 6.854,
+        "rear": 4.0,
+        "front": 2.485
+      }
+    },
+    {
+      "steer_deg": 45,
+      "lower_min_xy": [
+        -77.473,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.473,
+        97.473
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.527,
+        "right": 6.527,
+        "rear": 4.0,
+        "front": 2.527
+      }
+    },
+    {
+      "steer_deg": 50,
+      "lower_min_xy": [
+        -77.515,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.515,
+        97.146
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.485,
+        "right": 6.485,
+        "rear": 4.0,
+        "front": 2.854
+      }
+    },
+    {
+      "steer_deg": 55,
+      "lower_min_xy": [
+        -77.271,
+        -136.0
+      ],
+      "lower_max_xy": [
+        77.271,
+        96.536
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 6.729,
+        "right": 6.729,
+        "rear": 4.0,
+        "front": 3.464
+      }
+    },
+    {
+      "steer_deg": 60,
+      "lower_min_xy": [
+        -76.744,
+        -136.0
+      ],
+      "lower_max_xy": [
+        76.744,
+        95.648
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 7.256,
+        "right": 7.256,
+        "rear": 4.0,
+        "front": 4.352
+      }
+    },
+    {
+      "steer_deg": 65,
+      "lower_min_xy": [
+        -75.937,
+        -136.0
+      ],
+      "lower_max_xy": [
+        75.937,
+        94.489
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 8.063,
+        "right": 8.063,
+        "rear": 4.0,
+        "front": 5.511
+      }
+    },
+    {
+      "steer_deg": 70,
+      "lower_min_xy": [
+        -74.857,
+        -136.0
+      ],
+      "lower_max_xy": [
+        74.857,
+        93.067
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 9.143,
+        "right": 9.143,
+        "rear": 4.0,
+        "front": 6.933
+      }
+    },
+    {
+      "steer_deg": 75,
+      "lower_min_xy": [
+        -73.511,
+        -136.0
+      ],
+      "lower_max_xy": [
+        73.511,
+        91.394
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 10.489,
+        "right": 10.489,
+        "rear": 4.0,
+        "front": 8.606
+      }
+    },
+    {
+      "steer_deg": 80,
+      "lower_min_xy": [
+        -71.91,
+        -136.0
+      ],
+      "lower_max_xy": [
+        71.91,
+        89.481
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 12.09,
+        "right": 12.09,
+        "rear": 4.0,
+        "front": 10.519
+      }
+    },
+    {
+      "steer_deg": 85,
+      "lower_min_xy": [
+        -70.067,
+        -136.0
+      ],
+      "lower_max_xy": [
+        70.067,
+        88.0
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 13.933,
+        "right": 13.933,
+        "rear": 4.0,
+        "front": 12.0
+      }
+    },
+    {
+      "steer_deg": 90,
+      "lower_min_xy": [
+        -67.994,
+        -136.0
+      ],
+      "lower_max_xy": [
+        67.994,
+        88.0
+      ],
+      "fully_covered": true,
+      "margins_mm": {
+        "left": 16.006,
+        "right": 16.006,
+        "rear": 4.0,
+        "front": 12.0
+      }
+    }
+  ]
+}

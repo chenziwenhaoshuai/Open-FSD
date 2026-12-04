@@ -1,0 +1,106 @@
+[
+  {
+    "file": "07_kingpin_cap_x1_print.stl",
+    "part": "07_kingpin_cap",
+    "copy": 1,
+    "label": "主销盖",
+    "orientation": "flat_on_bed",
+    "fit_note": "锥销最大直径 2.86 mm；名义单边间隙 0.22 mm。"
+  },
+  {
+    "file": "07_kingpin_cap_x2_print.stl",
+    "part": "07_kingpin_cap",
+    "copy": 2,
+    "label": "主销盖",
+    "orientation": "flat_on_bed",
+    "fit_note": "锥销最大直径 2.86 mm；名义单边间隙 0.22 mm。"
+  },
+  {
+    "file": "25_lock_pin_x1_print.stl",
+    "part": "25_lock_pin",
+    "copy": 1,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "25_lock_pin_x2_print.stl",
+    "part": "25_lock_pin",
+    "copy": 2,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "25_lock_pin_x3_print.stl",
+    "part": "25_lock_pin",
+    "copy": 3,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "25_lock_pin_x4_print.stl",
+    "part": "25_lock_pin",
+    "copy": 4,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "25_lock_pin_x5_print.stl",
+    "part": "25_lock_pin",
+    "copy": 5,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "25_lock_pin_x6_print.stl",
+    "part": "25_lock_pin",
+    "copy": 6,
+    "label": "通用锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。"
+  },
+  {
+    "file": "26_wheel_lock_pin_x1_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 1,
+    "label": "轮轴端销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；T 头加宽至 24 mm，轴端伸入至距孔底约 0.1 mm。"
+  },
+  {
+    "file": "26_wheel_lock_pin_x2_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 2,
+    "label": "轮轴端销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；T 头加宽至 24 mm，轴端伸入至距孔底约 0.1 mm。"
+  },
+  {
+    "file": "27_steering_lock_pin_x1_print.stl",
+    "part": "27_steering_lock_pin",
+    "copy": 1,
+    "label": "转向锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.00 mm 方轴；名义总间隙 0.60 mm。"
+  },
+  {
+    "file": "27_steering_lock_pin_x2_print.stl",
+    "part": "27_steering_lock_pin",
+    "copy": 2,
+    "label": "转向锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.00 mm 方轴；名义总间隙 0.60 mm。"
+  },
+  {
+    "file": "27_steering_lock_pin_x3_print.stl",
+    "part": "27_steering_lock_pin",
+    "copy": 3,
+    "label": "转向锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.00 mm 方轴；名义总间隙 0.60 mm。"
+  }
+]

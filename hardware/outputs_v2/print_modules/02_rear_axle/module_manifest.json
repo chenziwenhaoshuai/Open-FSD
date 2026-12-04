@@ -1,0 +1,444 @@
+[
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "08_rear_drive_module_print.stl",
+    "source_file": "08_rear_drive_module_print.stl",
+    "part": "08_rear_drive_module",
+    "copy": 1,
+    "orientation": "base_down",
+    "print_note": "Base on bed; gearbox and pylons rise.",
+    "bbox_mm": [
+      91.2,
+      120.0,
+      46.6
+    ],
+    "volume_mm3": 66888.37
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "09_motor_clip_front_print.stl",
+    "source_file": "09_motor_clip_front_print.stl",
+    "part": "09_motor_clip_front",
+    "copy": 1,
+    "orientation": "top_down",
+    "print_note": "Clamp bar on bed; legs rise.",
+    "bbox_mm": [
+      36.2,
+      7.5,
+      27.6
+    ],
+    "volume_mm3": 1501.01
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "10_motor_clip_rear_print.stl",
+    "source_file": "10_motor_clip_rear_print.stl",
+    "part": "10_motor_clip_rear",
+    "copy": 1,
+    "orientation": "top_down",
+    "print_note": "Clamp bar on bed; legs rise.",
+    "bbox_mm": [
+      39.0,
+      8.0,
+      29.4
+    ],
+    "volume_mm3": 1767.14
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "11_gearbox_cover_print.stl",
+    "source_file": "11_gearbox_cover_print.stl",
+    "part": "11_gearbox_cover",
+    "copy": 1,
+    "orientation": "side_flat",
+    "print_note": "Lay the cover plate flat; no integral shafts.",
+    "bbox_mm": [
+      26.9,
+      78.5,
+      3.0
+    ],
+    "volume_mm3": 5777.23
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "12_motor_coupler_print.stl",
+    "source_file": "12_motor_coupler_print.stl",
+    "part": "12_motor_coupler",
+    "copy": 1,
+    "orientation": "socket_down",
+    "print_note": "Socket face on bed; part rises vertically; 3 mm brim.",
+    "bbox_mm": [
+      11.4,
+      11.4,
+      27.2
+    ],
+    "volume_mm3": 1677.16
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "13_pinion_12t_print.stl",
+    "source_file": "13_pinion_12t_print.stl",
+    "part": "13_pinion_12t",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Gear axis vertical; print teeth flat.",
+    "bbox_mm": [
+      14.0,
+      14.0,
+      7.0
+    ],
+    "volume_mm3": 555.89
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "14_idler_24t_x1_print.stl",
+    "source_file": "14_idler_24t_x1_print.stl",
+    "part": "14_idler_24t",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Gear axis vertical; print one at a time or allow spacing.",
+    "bbox_mm": [
+      26.0,
+      26.0,
+      7.0
+    ],
+    "volume_mm3": 2483.81
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "14_idler_24t_x2_print.stl",
+    "source_file": "14_idler_24t_x2_print.stl",
+    "part": "14_idler_24t",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Gear axis vertical; print one at a time or allow spacing.",
+    "bbox_mm": [
+      26.0,
+      26.0,
+      7.0
+    ],
+    "volume_mm3": 2483.81
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "15_axle_gear_24t_print.stl",
+    "source_file": "15_axle_gear_24t_print.stl",
+    "part": "15_axle_gear_24t",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Gear axis vertical; print teeth flat.",
+    "bbox_mm": [
+      26.0,
+      26.0,
+      7.0
+    ],
+    "volume_mm3": 2655.37
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "16_rear_axle_print.stl",
+    "source_file": "16_rear_axle_print.stl",
+    "part": "16_rear_axle",
+    "copy": 1,
+    "orientation": "side",
+    "print_note": "Axis horizontal; continuous shaft with wheel-end pin bores; add brim.",
+    "bbox_mm": [
+      126.4,
+      8.0,
+      8.0
+    ],
+    "volume_mm3": 6129.13
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "17_wheel_hub_rear_x1_print.stl",
+    "source_file": "17_wheel_hub_x3_print.stl",
+    "part": "17_wheel_hub",
+    "copy": 3,
+    "orientation": "flat",
+    "print_note": "Hub axis vertical; closed body; no supports.",
+    "bbox_mm": [
+      14.79,
+      14.32,
+      10.0
+    ],
+    "volume_mm3": 1028.01
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "17_wheel_hub_rear_x2_print.stl",
+    "source_file": "17_wheel_hub_x4_print.stl",
+    "part": "17_wheel_hub",
+    "copy": 4,
+    "orientation": "flat",
+    "print_note": "Hub axis vertical; closed body; no supports.",
+    "bbox_mm": [
+      14.79,
+      14.32,
+      10.0
+    ],
+    "volume_mm3": 1028.01
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "18_wheel_rim_rear_x1_print.stl",
+    "source_file": "18_wheel_rim_x3_print.stl",
+    "part": "18_wheel_rim",
+    "copy": 3,
+    "orientation": "flat",
+    "print_note": "Closed outer face on bed; three vertical through-holes; no support.",
+    "bbox_mm": [
+      48.28,
+      48.29,
+      16.0
+    ],
+    "volume_mm3": 12582.1
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "18_wheel_rim_rear_x2_print.stl",
+    "source_file": "18_wheel_rim_x4_print.stl",
+    "part": "18_wheel_rim",
+    "copy": 4,
+    "orientation": "flat",
+    "print_note": "Closed outer face on bed; three vertical through-holes; no support.",
+    "bbox_mm": [
+      48.28,
+      48.29,
+      16.0
+    ],
+    "volume_mm3": 12582.1
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "19_tire_tpu_rear_x1_print.stl",
+    "source_file": "19_tire_tpu_x3_print.stl",
+    "part": "19_tire_tpu",
+    "copy": 3,
+    "orientation": "flat",
+    "print_note": "Simple solid ring; no overhangs or supports.",
+    "bbox_mm": [
+      55.98,
+      55.99,
+      18.0
+    ],
+    "volume_mm3": 11749.73
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "19_tire_tpu_rear_x2_print.stl",
+    "source_file": "19_tire_tpu_x4_print.stl",
+    "part": "19_tire_tpu",
+    "copy": 4,
+    "orientation": "flat",
+    "print_note": "Simple solid ring; no overhangs or supports.",
+    "bbox_mm": [
+      55.98,
+      55.99,
+      18.0
+    ],
+    "volume_mm3": 11749.73
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "21_gearbox_pin_print.stl",
+    "source_file": "21_gearbox_pin_print.stl",
+    "part": "21_gearbox_pin",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "T-pin lying flat; no support.",
+    "bbox_mm": [
+      6.4,
+      3.2,
+      10.0
+    ],
+    "volume_mm3": 122.88
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "25_lock_pin_rear_x1_print.stl",
+    "source_file": "25_lock_pin_x7_print.stl",
+    "part": "25_lock_pin",
+    "copy": 7,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "25_lock_pin_rear_x2_print.stl",
+    "source_file": "25_lock_pin_x8_print.stl",
+    "part": "25_lock_pin",
+    "copy": 8,
+    "orientation": "flat",
+    "print_note": "Square T-pin lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      12.0,
+      3.2
+    ],
+    "volume_mm3": 148.48
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "26_wheel_lock_pin_rear_x1_print.stl",
+    "source_file": "26_wheel_lock_pin_x3_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 3,
+    "orientation": "flat",
+    "print_note": "Square wheel T-pin lying flat; no support.",
+    "bbox_mm": [
+      14.0,
+      10.0,
+      3.2
+    ],
+    "volume_mm3": 164.61
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "26_wheel_lock_pin_rear_x2_print.stl",
+    "source_file": "26_wheel_lock_pin_x4_print.stl",
+    "part": "26_wheel_lock_pin",
+    "copy": 4,
+    "orientation": "flat",
+    "print_note": "Square wheel T-pin lying flat; no support.",
+    "bbox_mm": [
+      14.0,
+      10.0,
+      3.2
+    ],
+    "volume_mm3": 164.61
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "29_gear_post_x1_print.stl",
+    "source_file": "29_gear_post_x1_print.stl",
+    "part": "29_gear_post",
+    "copy": 1,
+    "orientation": "head_down",
+    "print_note": "Flange on bed; solid idler shaft rises vertically.",
+    "bbox_mm": [
+      6.8,
+      6.8,
+      15.0
+    ],
+    "volume_mm3": 212.19
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "29_gear_post_x2_print.stl",
+    "source_file": "29_gear_post_x2_print.stl",
+    "part": "29_gear_post",
+    "copy": 2,
+    "orientation": "head_down",
+    "print_note": "Flange on bed; solid idler shaft rises vertically.",
+    "bbox_mm": [
+      6.8,
+      6.8,
+      15.0
+    ],
+    "volume_mm3": 212.19
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "30_pinion_cap_print.stl",
+    "source_file": "30_pinion_cap_print.stl",
+    "part": "30_pinion_cap",
+    "copy": 1,
+    "orientation": "head_down",
+    "print_note": "Round head on bed; square shank rises vertically.",
+    "bbox_mm": [
+      8.0,
+      8.0,
+      5.4
+    ],
+    "volume_mm3": 109.43
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "31_rear_axle_spacer_x1_print.stl",
+    "source_file": "31_rear_axle_spacer_x1_print.stl",
+    "part": "31_rear_axle_spacer",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Double-D thrust ring; no support.",
+    "bbox_mm": [
+      10.8,
+      10.8,
+      4.8
+    ],
+    "volume_mm3": 181.05
+  },
+  {
+    "module": "02_rear_axle",
+    "module_label": "后轴模块",
+    "module_description": "TT 电机固定件、后驱齿轮组、贯通后轴、独立齿轮柱和两个后轮。",
+    "file": "31_rear_axle_spacer_x2_print.stl",
+    "source_file": "31_rear_axle_spacer_x2_print.stl",
+    "part": "31_rear_axle_spacer",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Double-D thrust ring; no support.",
+    "bbox_mm": [
+      10.8,
+      10.8,
+      4.8
+    ],
+    "volume_mm3": 181.05
+  }
+]

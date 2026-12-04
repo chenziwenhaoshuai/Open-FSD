@@ -1,0 +1,298 @@
+{
+  "file": "outputs_v2/stl_print/03_servo_horn_print.stl",
+  "layer_step_mm": 0.2,
+  "layers_checked": 41,
+  "max_components": 1,
+  "minimum_component_area_mm2": 22.878,
+  "disconnected_layers": [],
+  "pass": true,
+  "layers": [
+    {
+      "z_mm": 0.05,
+      "components": 1,
+      "areas_mm2": [
+        69.465
+      ]
+    },
+    {
+      "z_mm": 0.25,
+      "components": 1,
+      "areas_mm2": [
+        69.465
+      ]
+    },
+    {
+      "z_mm": 0.45,
+      "components": 1,
+      "areas_mm2": [
+        69.466
+      ]
+    },
+    {
+      "z_mm": 0.65,
+      "components": 1,
+      "areas_mm2": [
+        69.466
+      ]
+    },
+    {
+      "z_mm": 0.85,
+      "components": 1,
+      "areas_mm2": [
+        69.466
+      ]
+    },
+    {
+      "z_mm": 1.05,
+      "components": 1,
+      "areas_mm2": [
+        69.466
+      ]
+    },
+    {
+      "z_mm": 1.25,
+      "components": 1,
+      "areas_mm2": [
+        69.466
+      ]
+    },
+    {
+      "z_mm": 1.45,
+      "components": 1,
+      "areas_mm2": [
+        69.466
+      ]
+    },
+    {
+      "z_mm": 1.65,
+      "components": 1,
+      "areas_mm2": [
+        69.465
+      ]
+    },
+    {
+      "z_mm": 1.85,
+      "components": 1,
+      "areas_mm2": [
+        69.465
+      ]
+    },
+    {
+      "z_mm": 2.05,
+      "components": 1,
+      "areas_mm2": [
+        167.549
+      ]
+    },
+    {
+      "z_mm": 2.25,
+      "components": 1,
+      "areas_mm2": [
+        167.55
+      ]
+    },
+    {
+      "z_mm": 2.45,
+      "components": 1,
+      "areas_mm2": [
+        167.551
+      ]
+    },
+    {
+      "z_mm": 2.65,
+      "components": 1,
+      "areas_mm2": [
+        167.551
+      ]
+    },
+    {
+      "z_mm": 2.85,
+      "components": 1,
+      "areas_mm2": [
+        167.551
+      ]
+    },
+    {
+      "z_mm": 3.05,
+      "components": 1,
+      "areas_mm2": [
+        167.552
+      ]
+    },
+    {
+      "z_mm": 3.25,
+      "components": 1,
+      "areas_mm2": [
+        167.552
+      ]
+    },
+    {
+      "z_mm": 3.45,
+      "components": 1,
+      "areas_mm2": [
+        167.552
+      ]
+    },
+    {
+      "z_mm": 3.65,
+      "components": 1,
+      "areas_mm2": [
+        167.552
+      ]
+    },
+    {
+      "z_mm": 3.85,
+      "components": 1,
+      "areas_mm2": [
+        167.552
+      ]
+    },
+    {
+      "z_mm": 4.05,
+      "components": 1,
+      "areas_mm2": [
+        167.552
+      ]
+    },
+    {
+      "z_mm": 4.25,
+      "components": 1,
+      "areas_mm2": [
+        167.552
+      ]
+    },
+    {
+      "z_mm": 4.45,
+      "components": 1,
+      "areas_mm2": [
+        167.551
+      ]
+    },
+    {
+      "z_mm": 4.65,
+      "components": 1,
+      "areas_mm2": [
+        138.289
+      ]
+    },
+    {
+      "z_mm": 4.85,
+      "components": 1,
+      "areas_mm2": [
+        55.363
+      ]
+    },
+    {
+      "z_mm": 5.05,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 5.25,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 5.45,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 5.65,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 5.85,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 6.05,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 6.25,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 6.45,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 6.65,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 6.85,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 7.05,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 7.25,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 7.45,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 7.65,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 7.85,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    },
+    {
+      "z_mm": 8.05,
+      "components": 1,
+      "areas_mm2": [
+        22.878
+      ]
+    }
+  ]
+}

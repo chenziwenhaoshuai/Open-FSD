@@ -1,0 +1,121 @@
+[
+  {
+    "module": "03_other",
+    "module_label": "其他",
+    "module_description": "顶板、适配片、原 PhoneCar v2 手机支架及刚性安装件。",
+    "file": "20_top_deck_print.stl",
+    "source_file": "20_top_deck_print.stl",
+    "part": "20_top_deck",
+    "copy": 1,
+    "orientation": "top_down",
+    "print_note": "Plain top face on bed; no underside pockets; no support.",
+    "bbox_mm": [
+      168.0,
+      240.0,
+      12.0
+    ],
+    "volume_mm3": 193220.6
+  },
+  {
+    "module": "03_other",
+    "module_label": "其他",
+    "module_description": "顶板、适配片、原 PhoneCar v2 手机支架及刚性安装件。",
+    "file": "22_fit_gauge_print.stl",
+    "source_file": "22_fit_gauge_print.stl",
+    "part": "22_fit_gauge",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Test coupon for print calibration.",
+    "bbox_mm": [
+      68.0,
+      50.0,
+      6.0
+    ],
+    "volume_mm3": 17683.33
+  },
+  {
+    "module": "03_other",
+    "module_label": "其他",
+    "module_description": "顶板、适配片、原 PhoneCar v2 手机支架及刚性安装件。",
+    "file": "23_phone_holder_print.stl",
+    "source_file": "23_phone_holder_print.stl",
+    "part": "23_phone_holder",
+    "copy": 1,
+    "orientation": "base_down",
+    "print_note": "Exact PhoneCar v2 holder; base on bed; no supports.",
+    "bbox_mm": [
+      84.8,
+      39.0,
+      38.8
+    ],
+    "volume_mm3": 46144.61
+  },
+  {
+    "module": "03_other",
+    "module_label": "其他",
+    "module_description": "顶板、适配片、原 PhoneCar v2 手机支架及刚性安装件。",
+    "file": "24_phone_post_x1_print.stl",
+    "source_file": "24_phone_post_x1_print.stl",
+    "part": "24_phone_post",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Square post and T-head lie flat; no supports.",
+    "bbox_mm": [
+      18.0,
+      20.1,
+      4.25
+    ],
+    "volume_mm3": 909.82
+  },
+  {
+    "module": "03_other",
+    "module_label": "其他",
+    "module_description": "顶板、适配片、原 PhoneCar v2 手机支架及刚性安装件。",
+    "file": "24_phone_post_x2_print.stl",
+    "source_file": "24_phone_post_x2_print.stl",
+    "part": "24_phone_post",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Square post and T-head lie flat; no supports.",
+    "bbox_mm": [
+      18.0,
+      20.1,
+      4.25
+    ],
+    "volume_mm3": 909.82
+  },
+  {
+    "module": "03_other",
+    "module_label": "其他",
+    "module_description": "顶板、适配片、原 PhoneCar v2 手机支架及刚性安装件。",
+    "file": "28_phone_lock_pin_x1_print.stl",
+    "source_file": "28_phone_lock_pin_x1_print.stl",
+    "part": "28_phone_lock_pin",
+    "copy": 1,
+    "orientation": "flat",
+    "print_note": "Square T-key lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      9.0,
+      3.2
+    ],
+    "volume_mm3": 117.76
+  },
+  {
+    "module": "03_other",
+    "module_label": "其他",
+    "module_description": "顶板、适配片、原 PhoneCar v2 手机支架及刚性安装件。",
+    "file": "28_phone_lock_pin_x2_print.stl",
+    "source_file": "28_phone_lock_pin_x2_print.stl",
+    "part": "28_phone_lock_pin",
+    "copy": 2,
+    "orientation": "flat",
+    "print_note": "Square T-key lying flat; no support.",
+    "bbox_mm": [
+      7.2,
+      9.0,
+      3.2
+    ],
+    "volume_mm3": 117.76
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "part": "07_kingpin_cap",
+    "label": "主销盖",
+    "copies": 2,
+    "nominal_hole_mm": 3.3,
+    "fit_note": "锥销最大直径 2.86 mm；名义单边间隙 0.22 mm。",
+    "bbox_mm": [
+      11.997,
+      11.999,
+      7.2
+    ],
+    "volume_mm3": 275.441,
+    "watertight": true,
+    "single_component": true
+  },
+  {
+    "part": "21_gearbox_pin",
+    "label": "齿轮箱盖销",
+    "copies": 1,
+    "nominal_hole_mm": 3.2,
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。",
+    "bbox_mm": [
+      6.0,
+      10.0,
+      2.8
+    ],
+    "volume_mm3": 84.512,
+    "watertight": true,
+    "single_component": true
+  },
+  {
+    "part": "25_lock_pin",
+    "label": "通用锁销",
+    "copies": 8,
+    "nominal_hole_mm": 3.2,
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.65 mm。",
+    "bbox_mm": [
+      7.0,
+      2.9,
+      12.4
+    ],
+    "volume_mm3": 107.118,
+    "watertight": true,
+    "single_component": true
+  },
+  {
+    "part": "26_wheel_lock_pin",
+    "label": "轮轴端销",
+    "copies": 4,
+    "nominal_hole_mm": 3.2,
+    "fit_note": "2.55 mm 方轴；T 头加宽至 24 mm，轴端伸入至距孔底约 0.1 mm。",
+    "bbox_mm": [
+      24.0,
+      3.0,
+      11.1
+    ],
+    "volume_mm3": 215.164,
+    "watertight": true,
+    "single_component": true
+  },
+  {
+    "part": "27_steering_lock_pin",
+    "label": "转向锁销",
+    "copies": 3,
+    "nominal_hole_mm": 2.6,
+    "fit_note": "2.00 mm 方轴；名义总间隙 0.60 mm。",
+    "bbox_mm": [
+      5.6,
+      2.6,
+      6.6
+    ],
+    "volume_mm3": 45.775,
+    "watertight": true,
+    "single_component": true
+  },
+  {
+    "part": "28_phone_lock_pin",
+    "label": "手机支架锁销",
+    "copies": 2,
+    "nominal_hole_mm": 3.35,
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.80 mm。",
+    "bbox_mm": [
+      6.8,
+      9.4,
+      2.8
+    ],
+    "volume_mm3": 85.09,
+    "watertight": true,
+    "single_component": true
+  }
+]

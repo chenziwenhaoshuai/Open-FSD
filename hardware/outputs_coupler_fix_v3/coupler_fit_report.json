@@ -1,0 +1,17 @@
+{
+  "part": "12_motor_coupler",
+  "motor_end_bore": "double-D, 5.6 mm round with 3.7 mm across flats",
+  "shaft_reference": "Bambu TT 5.4 mm shaft with two flats at +/-1.75 mm",
+  "nominal_radial_clearance_mm": 0.1,
+  "nominal_flat_clearance_mm": 0.1,
+  "tt_shaft_overlap_mm3": 0.0,
+  "section_flat_half_distance_mm": 1.85,
+  "section_flat_vertices": 6,
+  "single_component": true,
+  "watertight": true,
+  "print_single_component": true,
+  "print_watertight": true,
+  "print_bed_min_z_mm": 0.0,
+  "volume_mm3": 1688.285,
+  "pass": true
+}

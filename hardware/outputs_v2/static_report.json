@@ -1,0 +1,662 @@
+[
+  {
+    "category": "gear_mesh",
+    "a": "pinion",
+    "b": "idler_1",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_mesh",
+    "a": "idler_1",
+    "b": "idler_2",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_mesh",
+    "a": "idler_2",
+    "b": "axle_gear",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "pinion",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "idler_1",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "idler_2",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "axle_gear",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "pinion",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "idler_1",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "idler_2",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_housing",
+    "a": "axle_gear",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_motor",
+    "a": "pinion",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_motor",
+    "a": "idler_1",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_motor",
+    "a": "idler_2",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_to_motor",
+    "a": "axle_gear",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_interface",
+    "a": "motor_coupler",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_interface",
+    "a": "motor_coupler",
+    "b": "pinion",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_interface",
+    "a": "pinion_cap",
+    "b": "motor_coupler",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_interface",
+    "a": "pinion_cap",
+    "b": "pinion",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_interface",
+    "a": "motor_coupler",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_interface",
+    "a": "motor_coupler",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_interface",
+    "a": "rear_axle",
+    "b": "axle_gear",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_interface",
+    "a": "rear_axle",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_interface",
+    "a": "rear_axle",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "housing_interface",
+    "a": "rear_module",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "cover_pin_interface",
+    "a": "gearbox_pin_rear",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "cover_pin_interface",
+    "a": "gearbox_pin_rear",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_post_interface",
+    "a": "gear_post_1",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_post_interface",
+    "a": "gear_post_1",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_post_interface",
+    "a": "gear_post_1",
+    "b": "idler_1",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_post_interface",
+    "a": "gear_post_2",
+    "b": "gearbox_cover",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_post_interface",
+    "a": "gear_post_2",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "gear_post_interface",
+    "a": "gear_post_2",
+    "b": "idler_2",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_clip_interface",
+    "a": "motor_clip_front",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_clip_interface",
+    "a": "motor_clip_rear",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_clip_interface",
+    "a": "motor_clip_front",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "motor_clip_interface",
+    "a": "motor_clip_rear",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_interface",
+    "a": "servo_retainer",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_interface",
+    "a": "top_deck",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_interface",
+    "a": "top_deck",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_clearance",
+    "a": "top_deck",
+    "b": "reference_tt",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_clearance",
+    "a": "top_deck",
+    "b": "reference_sg90",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_clearance",
+    "a": "top_deck",
+    "b": "servo_horn",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "rear_wheel_clearance",
+    "a": "top_deck",
+    "b": "tire_rear_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "rear_wheel_clearance",
+    "a": "top_deck",
+    "b": "tire_rear_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "front_wheel_clearance",
+    "a": "top_deck",
+    "b": "tire_front_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "front_wheel_clearance",
+    "a": "top_deck",
+    "b": "tire_front_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "rear_wheel_clearance",
+    "a": "rear_module",
+    "b": "tire_rear_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "rear_wheel_clearance",
+    "a": "rear_module",
+    "b": "tire_rear_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_interface",
+    "a": "front_module",
+    "b": "reference_sg90",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_interface",
+    "a": "servo_retainer",
+    "b": "reference_sg90",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_interface",
+    "a": "servo_horn",
+    "b": "reference_sg90",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "kingpin_cap_clearance",
+    "a": "kingpin_cap_R",
+    "b": "knuckle_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "kingpin_cap_clearance",
+    "a": "kingpin_cap_L",
+    "b": "knuckle_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "kingpin_cap_clearance",
+    "a": "kingpin_cap_R",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "kingpin_cap_clearance",
+    "a": "kingpin_cap_L",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_interface",
+    "a": "steering_tiebar",
+    "b": "servo_horn",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_interface",
+    "a": "steering_tiebar",
+    "b": "knuckle_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_interface",
+    "a": "steering_tiebar",
+    "b": "knuckle_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_lock_interface",
+    "a": "steering_lock_pin_R",
+    "b": "steering_tiebar",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_lock_interface",
+    "a": "steering_lock_pin_L",
+    "b": "steering_tiebar",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_lock_interface",
+    "a": "steering_lock_pin_M",
+    "b": "steering_tiebar",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_lock_interface",
+    "a": "steering_lock_pin_R",
+    "b": "knuckle_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_lock_interface",
+    "a": "steering_lock_pin_L",
+    "b": "knuckle_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_lock_interface",
+    "a": "steering_lock_pin_M",
+    "b": "servo_horn",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_interface",
+    "a": "knuckle_R",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "steering_interface",
+    "a": "knuckle_L",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_interface",
+    "a": "wheel_hub_front_R",
+    "b": "knuckle_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_interface",
+    "a": "wheel_hub_front_L",
+    "b": "knuckle_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_interface",
+    "a": "wheel_hub_rear_R",
+    "b": "rear_axle",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_interface",
+    "a": "wheel_hub_rear_L",
+    "b": "rear_axle",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_R",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_R",
+    "b": "rear_axle",
+    "intersection_mm3": 0.29879
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_R",
+    "b": "wheel_hub_rear_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_R",
+    "b": "rim_rear_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_L",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_L",
+    "b": "rear_axle",
+    "intersection_mm3": 0.29879
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_L",
+    "b": "wheel_hub_rear_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "axle_spacer_interface",
+    "a": "axle_spacer_L",
+    "b": "rim_rear_L",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "tire_interface",
+    "a": "tire_rear_R",
+    "b": "rim_rear_R",
+    "intersection_mm3": 39.65993
+  },
+  {
+    "category": "hub_interface",
+    "a": "rim_rear_R",
+    "b": "wheel_hub_rear_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_pin_interface",
+    "a": "deck_lock_pin_FL",
+    "b": "top_deck",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_pin_interface",
+    "a": "deck_lock_pin_FL",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_pin_interface",
+    "a": "deck_lock_pin_RL",
+    "b": "top_deck",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "deck_pin_interface",
+    "a": "deck_lock_pin_RL",
+    "b": "rear_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_pin_interface",
+    "a": "servo_pin_FL",
+    "b": "servo_retainer",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_pin_interface",
+    "a": "servo_pin_FL",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_pin_interface",
+    "a": "servo_pin_RL",
+    "b": "servo_retainer",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "servo_pin_interface",
+    "a": "servo_pin_RL",
+    "b": "front_module",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_pin_interface",
+    "a": "wheel_lock_front_R",
+    "b": "wheel_hub_front_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_pin_interface",
+    "a": "wheel_lock_front_R",
+    "b": "rim_front_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_pin_interface",
+    "a": "wheel_lock_front_R",
+    "b": "knuckle_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_pin_interface",
+    "a": "wheel_lock_rear_R",
+    "b": "wheel_hub_rear_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_pin_interface",
+    "a": "wheel_lock_rear_R",
+    "b": "rim_rear_R",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "wheel_pin_interface",
+    "a": "wheel_lock_rear_R",
+    "b": "rear_axle",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_interface",
+    "a": "phone_holder",
+    "b": "top_deck",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_post_interface",
+    "a": "phone_holder",
+    "b": "phone_post_front",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_post_interface",
+    "a": "phone_holder",
+    "b": "phone_post_rear",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_post_interface",
+    "a": "phone_post_front",
+    "b": "top_deck",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_post_interface",
+    "a": "phone_post_rear",
+    "b": "top_deck",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_lock_interface",
+    "a": "phone_lock_front",
+    "b": "phone_post_front",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_lock_interface",
+    "a": "phone_lock_rear",
+    "b": "phone_post_rear",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_lock_interface",
+    "a": "phone_lock_front",
+    "b": "top_deck",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_lock_interface",
+    "a": "phone_lock_rear",
+    "b": "top_deck",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_clearance",
+    "a": "phone_holder",
+    "b": "servo_horn",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_clearance",
+    "a": "phone_holder",
+    "b": "steering_tiebar",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_slot_clearance",
+    "a": "phone_holder",
+    "b": "phone_bare_static",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_slot_clearance",
+    "a": "phone_holder",
+    "b": "phone_max_static",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_slot_clearance",
+    "a": "phone_post_front",
+    "b": "phone_bare_static",
+    "intersection_mm3": 0.0
+  },
+  {
+    "category": "phone_slot_clearance",
+    "a": "phone_post_rear",
+    "b": "phone_bare_static",
+    "intersection_mm3": 0.0
+  }
+]

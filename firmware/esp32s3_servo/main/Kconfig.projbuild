@@ -1,0 +1,25 @@
+menu "Open-FSD vehicle configuration"
+
+config TTCAR_WIFI_SSID
+    string "Wi-Fi SSID"
+    default ""
+    help
+        SSID of the 2.4 GHz WPA2 network shared by the phone,
+        tablet and ESP32-S3.
+
+config TTCAR_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+    help
+        WPA2 password with at least 8 characters. This value is written
+        to the generated sdkconfig, which must not be committed.
+
+config TTCAR_MOTOR_START_PCT
+    int "Motor start PWM percent"
+    range 0 100
+    default 60
+    help
+        PWM duty at which the TT motor starts moving. Throttle values
+        1-100 are remapped from this value to 100 percent.
+
+endmenu

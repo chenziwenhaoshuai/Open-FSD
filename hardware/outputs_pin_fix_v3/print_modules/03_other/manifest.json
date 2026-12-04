@@ -1,0 +1,18 @@
+[
+  {
+    "file": "28_phone_lock_pin_x1_print.stl",
+    "part": "28_phone_lock_pin",
+    "copy": 1,
+    "label": "手机支架锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.80 mm。"
+  },
+  {
+    "file": "28_phone_lock_pin_x2_print.stl",
+    "part": "28_phone_lock_pin",
+    "copy": 2,
+    "label": "手机支架锁销",
+    "orientation": "flat_on_bed",
+    "fit_note": "2.55 mm 方轴；名义总间隙 0.80 mm。"
+  }
+]

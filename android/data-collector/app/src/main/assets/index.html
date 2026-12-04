@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>TT-Car 数据采集控制台</title>
+<style>
+  :root{
+    --bg:#05090e;--panel:#0a1119;--line:rgba(121,168,204,.17);
+    --text:#ecf5fd;--muted:#8195a9;--cyan:#39bfff;--green:#42e89b;
+    --yellow:#ffd45c;--red:#ff5267;--dim:#111c27;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
+    font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;user-select:none}
+  body{background:
+    radial-gradient(1000px 600px at 8% -10%,rgba(57,191,255,.10),transparent 65%),
+    radial-gradient(800px 600px at 95% 110%,rgba(66,232,155,.08),transparent 60%),var(--bg)}
+  header{height:72px;display:flex;align-items:center;gap:18px;padding:0 24px;
+    border-bottom:1px solid var(--line);background:rgba(5,10,16,.9);backdrop-filter:blur(16px)}
+  .brand{font-size:20px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+  .brand span{color:var(--cyan)}
+  .brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:2px;font-weight:500;margin-top:2px}
+  .chips{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-left:auto}
+  .chip{display:flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid var(--line);
+    border-radius:999px;background:rgba(255,255,255,.025);font-size:12px;color:var(--muted);white-space:nowrap}
+  .dot{width:8px;height:8px;border-radius:50%;background:#5d6c7d}
+  .chip.on .dot{background:var(--green);box-shadow:0 0 12px var(--green)}
+  .chip.bad .dot{background:var(--red);box-shadow:0 0 12px var(--red)}
+  main{height:calc(100% - 72px);display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;padding:16px}
+  .video-card{position:relative;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+    background:#020507;box-shadow:0 24px 70px rgba(0,0,0,.45);aspect-ratio:3/4;
+    align-self:start;max-height:calc(100vh - 104px)}
+  .video-card img{width:100%;height:100%;object-fit:contain;display:block;background:#020507}
+  .video-hud{position:absolute;inset:0;pointer-events:none}
+  .hud-top{position:absolute;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;gap:10px}
+  .live,.hud-state{padding:8px 12px;border-radius:10px;border:1px solid var(--line);
+    background:rgba(4,10,15,.82);font-size:11px}
+  .live{display:flex;align-items:center;gap:8px;letter-spacing:1.2px;color:#b7ccdc}
+  .live i{display:block;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red)}
+  .hud-state{font-weight:800;letter-spacing:1.4px;color:var(--green)}
+  .crosshair{position:absolute;left:50%;top:56%;width:26px;height:26px;transform:translate(-50%,-50%);
+    border:1px solid rgba(255,255,255,.32);border-radius:50%}
+  .crosshair:before,.crosshair:after{content:"";position:absolute;background:rgba(255,255,255,.42)}
+  .crosshair:before{width:1px;height:38px;left:12px;top:-7px}
+  .crosshair:after{height:1px;width:38px;top:12px;left:-7px}
+  .hud-bottom{position:absolute;left:16px;right:16px;bottom:16px;display:flex;gap:10px;align-items:flex-end}
+  .big-read{min-width:128px;padding:12px 15px;border-radius:12px;border:1px solid var(--line);
+    background:rgba(4,10,15,.82);backdrop-filter:blur(10px)}
+  .big-read label{display:block;color:var(--muted);font-size:9px;letter-spacing:1.6px;margin-bottom:5px}
+  .big-read b{font-size:27px;font-variant-numeric:tabular-nums;font-weight:800}
+  .big-read b small{font-size:11px;color:var(--muted);font-weight:500;margin-left:3px}
+  .video-sub{margin-left:auto;padding:9px 12px;border-radius:10px;background:rgba(4,10,15,.82);
+    border:1px solid var(--line);font-size:11px;color:var(--muted)}
+  aside{display:flex;flex-direction:column;gap:12px;min-height:0;overflow:auto;padding-right:2px}
+  .panel{background:rgba(10,17,25,.92);border:1px solid var(--line);border-radius:16px;padding:15px}
+  .panel-title{font-size:10px;letter-spacing:1.8px;color:var(--muted);font-weight:700;margin-bottom:12px}
+  .mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .mode-grid.three{grid-template-columns:1fr 1fr 1fr}
+  .camera-row{display:grid;grid-template-columns:minmax(0,1fr) 82px;gap:8px}
+  .camera-row select{width:100%;min-height:44px;border:1px solid var(--line);
+    background:var(--dim);color:var(--text);border-radius:11px;padding:0 10px;
+    font:600 12px "Microsoft YaHei",system-ui,sans-serif}
+  button{border:1px solid var(--line);background:var(--dim);color:#c9d9e7;border-radius:11px;
+    min-height:44px;font:600 12px/1 "Segoe UI","Microsoft YaHei",sans-serif;cursor:pointer}
+  button:active{transform:scale(.98)}
+  button:disabled{opacity:.38;cursor:default}
+  button.manual.active{background:rgba(57,191,255,.16);border-color:rgba(57,191,255,.65);color:var(--cyan)}
+  button.stop{color:var(--red);border-color:rgba(255,82,103,.45);background:rgba(255,82,103,.07)}
+  button.record{color:var(--green);border-color:rgba(66,232,155,.5);background:rgba(66,232,155,.08)}
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;font-size:11px;margin-top:10px}
+  .stat{display:flex;justify-content:space-between;padding:7px 9px;border-radius:8px;background:rgba(255,255,255,.025)}
+  .stat span{color:var(--muted)}
+  .stat b{font-weight:600;max-width:64%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-left:8px}
+  .hint{text-align:center;color:var(--muted);font-size:10px;line-height:1.65;margin-top:8px;word-break:break-all}
+  .joy-wrap{position:relative;width:min(100%,230px);aspect-ratio:1;margin:6px auto 10px;border-radius:50%;
+    background:radial-gradient(circle,#0f1b27 0,#080f16 70%);
+    border:1px solid rgba(120,170,210,.22);touch-action:none;box-shadow:inset 0 0 50px rgba(0,0,0,.5)}
+  .joy-wrap:before,.joy-wrap:after{content:"";position:absolute;background:rgba(120,170,210,.12)}
+  .joy-wrap:before{left:9%;right:9%;top:50%;height:1px}
+  .joy-wrap:after{top:9%;bottom:9%;left:50%;width:1px}
+  .knob{position:absolute;left:50%;top:50%;width:34%;aspect-ratio:1;transform:translate(-50%,-50%);
+    border-radius:50%;background:radial-gradient(circle at 38% 30%,#3f5c72,#101c28 62%);
+    border:1px solid rgba(160,220,255,.38);box-shadow:0 12px 28px rgba(0,0,0,.55),0 0 22px rgba(57,191,255,.15)}
+  .knob:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;left:50%;top:50%;
+    transform:translate(-50%,-50%);background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
+  .param{display:grid;grid-template-columns:110px 1fr 54px;gap:9px;align-items:center;margin:9px 0;font-size:11px;color:#a9bece}
+  .param input[type=range]{width:100%;accent-color:var(--cyan)}
+  .param b{text-align:right;color:var(--text);font-variant-numeric:tabular-nums;font-size:11px}
+  .footer{font-size:9px;color:#596d80;text-align:center;letter-spacing:1px;margin:3px 0 12px}
+  @media(max-width:900px){
+    body{overflow:auto}header{height:auto;min-height:64px;padding:10px 14px;flex-wrap:wrap}
+    main{height:auto;display:flex;flex-direction:column;padding:10px}
+    .video-card{width:100%;max-height:none;aspect-ratio:3/4}aside{overflow:visible}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">TT-CAR <span>数据采集</span><small>端到端驾驶数据采集控制台</small></div>
+  <div class="chips">
+    <div class="chip" id="carChip"><i class="dot"></i><span>车辆离线</span></div>
+    <div class="chip" id="camChip"><i class="dot"></i><span>相机 --</span></div>
+    <div class="chip" id="dataChip"><i class="dot"></i><span>采集空闲</span></div>
+    <div class="chip"><span id="ipText">网络 --</span></div>
+    <div class="chip"><span id="batteryText">电量 --</span></div>
+  </div>
+</header>
+<main>
+  <section class="video-card">
+    <img id="video" alt="TT-Car 实时相机">
+    <div class="crosshair"></div>
+    <div class="video-hud">
+      <div class="hud-top">
+        <div class="live"><i></i><span>实时相机</span></div>
+        <div class="hud-state" id="hudState">停止</div>
+      </div>
+      <div class="hud-bottom">
+        <div class="big-read"><label>转角</label><b id="steerValue">0.0<small>°</small></b></div>
+        <div class="big-read"><label>油门</label><b id="throttleValue">0<small>%</small></b></div>
+        <div class="big-read"><label>已采集</label><b id="recordValue">0<small>帧</small></b></div>
+        <div class="video-sub" id="cameraInfo">相机未就绪</div>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <div class="panel">
+      <div class="panel-title">数据采集</div>
+      <div class="mode-grid three">
+        <button class="record" id="btnDataStart">开始采集</button>
+        <button class="stop" id="btnDataStop">结束并打包</button>
+        <button id="btnDataDownload">下载最新包</button>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><span>状态</span><b id="dataState">空闲</b></div>
+        <div class="stat"><span>时长</span><b id="dataDuration">--</b></div>
+        <div class="stat"><span>图像帧</span><b id="dataFrames">0</b></div>
+        <div class="stat"><span>采集帧率</span><b id="dataFps">--</b></div>
+        <div class="stat"><span>IMU 样本</span><b id="dataImu">0</b></div>
+        <div class="stat"><span>控制样本</span><b id="dataControl">0</b></div>
+        <div class="stat"><span>丢帧</span><b id="dataDropped">0</b></div>
+        <div class="stat"><span>数据体积</span><b id="dataBytes">0 MB</b></div>
+      </div>
+      <div class="hint" id="dataInfo">结束后自动生成 ZIP 数据包</div>
+      <div class="hint" id="dataZipUrl"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">遥控</div>
+      <div class="mode-grid">
+        <button class="manual" id="btnManual">手动</button>
+        <button class="stop" id="btnStop">急停</button>
+      </div>
+      <div class="joy-wrap" id="joy"><div class="knob" id="knob"></div></div>
+      <div class="hint">拖动摇杆控制 · 松手自动停车<br>键盘方向键 · 空格急停</div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">镜头</div>
+      <div class="camera-row">
+        <select id="cameraSelect"></select>
+        <button id="btnCameraSwitch">切换</button>
+      </div>
+      <div class="hint" id="cameraDetail">摄像头未就绪</div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">状态</div>
+      <div class="stat-grid">
+        <div class="stat"><span>相机帧率</span><b id="fpsText">--</b></div>
+        <div class="stat"><span>车辆</span><b id="carStateText">--</b></div>
+        <div class="stat"><span>姿态</span><b id="imuText">--</b></div>
+        <div class="stat"><span>航向 / 横摆</span><b id="headingText">--</b></div>
+        <div class="stat"><span>定位</span><b id="gpsText">--</b></div>
+        <div class="stat"><span>日志</span><b id="logText">--</b></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">遥控限制</div>
+      <div class="param"><span>最大油门</span><input id="pMaxThrottle" type="range" min="5" max="60" step="1"><b id="vMaxThrottle"></b></div>
+      <div class="param"><span>最大转角</span><input id="pMaxSteer" type="range" min="8" max="20" step="1"><b id="vMaxSteer"></b></div>
+      <div class="mode-grid" style="margin-top:9px">
+        <button id="applyParams">应用参数</button>
+        <button id="btnDownloadLog">下载日志</button>
+      </div>
+    </div>
+    <div class="footer">数据采集模式 · 结束采集自动停车并打包 · 保留物理急停</div>
+  </aside>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const state={mode:'停止',maxSteer:20,maxThrottle:32,manualActive:false,joyX:0,joyY:0,key:new Set()};
+let paramsDirty=false,lastManualSend=0,cameraSignature='',cameraDirty=false;
+
+function setStream(id,url){
+  const img=$(id);
+  img.onerror=()=>setTimeout(()=>{img.src=url+'?t='+Date.now()},900);
+  img.src=url+'?t='+Date.now();
+}
+setStream('video','/video');
+
+function sendControl(mode,steer=0,throttle=0){
+  fetch(`/api/control?mode=${encodeURIComponent(mode)}&steer=${Math.round(steer)}&throttle=${Math.round(throttle)}`,{cache:'no-store'}).catch(()=>{});
+}
+$('btnManual').onclick=()=>sendControl('manual',0,0);
+$('btnStop').onclick=()=>sendControl('stop');
+$('btnDownloadLog').onclick=()=>{window.location.href='/api/logs/latest'};
+$('btnDataStart').onclick=()=>{
+  fetch('/api/data/start',{cache:'no-store'}).then(r=>{
+    if(!r.ok)throw new Error('start failed');
+    return r.json();
+  }).then(updateStatus).catch(()=>alert('开始采集失败，请检查相机和手机存储'));
+};
+$('btnDataStop').onclick=()=>{
+  fetch('/api/data/stop',{cache:'no-store'}).then(r=>r.json()).then(updateStatus).catch(()=>{});
+};
+$('btnDataDownload').onclick=()=>{window.location.href='/api/data/latest.zip'};
+$('cameraSelect').onchange=()=>{cameraDirty=true};
+$('btnCameraSwitch').onclick=()=>{
+  const id=$('cameraSelect').value;
+  if(!id)return;
+  fetch('/api/camera?id='+encodeURIComponent(id),{cache:'no-store'}).then(r=>{
+    if(!r.ok)throw new Error('camera switch failed');
+    cameraDirty=false;
+    return r.json();
+  }).then(updateStatus).catch(()=>{});
+};
+
+function updateStatus(){
+  fetch('/api/status',{cache:'no-store'}).then(r=>r.json()).then(s=>{
+    const v=s.vehicle,car=v.car,cam=s.camera,data=s.data||{};
+    const log=s.log||{};
+    state.mode=v.modeName;
+    state.maxSteer=v.params.maxSteer;
+    state.maxThrottle=v.params.maxThrottle;
+    $('carChip').className='chip '+(car.connected?'on':'bad');
+    $('carChip').querySelector('span').textContent=car.connected?('车辆 '+car.host):'车辆离线';
+    $('carChip').title=car.connected?car.error||'车辆在线':'车辆离线';
+    $('camChip').className='chip '+(cam.ready?'on':'bad');
+    $('camChip').querySelector('span').textContent='相机 '+(cam.ready?cam.fps.toFixed(1)+' 帧/秒':'--');
+    $('dataChip').className='chip '+(data.recording?'on':data.finalizing?'bad':'');
+    $('dataChip').querySelector('span').textContent=data.recording
+      ? '采集中 '+(data.frames||0)+' 帧'
+      : data.finalizing ? '正在打包'
+      : data.zip_ready ? '数据可下载' : '采集空闲';
+    const cameras=cam.cameras||[];
+    const signature=cameras.map(c=>c.id+':'+c.label+':'+c.fov).join('|');
+    if(signature!==cameraSignature){
+      cameraSignature=signature;
+      const select=$('cameraSelect');
+      select.replaceChildren();
+      for(const item of cameras){
+        const option=document.createElement('option');
+        option.value=item.id;
+        option.textContent=item.label+' · '+item.fov.toFixed(0)+'°';
+        select.appendChild(option);
+      }
+      cameraDirty=false;
+    }
+    if(!cameraDirty)$('cameraSelect').value=cam.currentId||'';
+    $('cameraInfo').textContent=cam.ready?('相机 '+cam.fps.toFixed(1)+' 帧/秒'):'相机未就绪';
+    $('cameraDetail').textContent=cameras.length
+      ? '当前 '+cam.label+' · 水平视野 '+cam.fov.toFixed(1)+'° · 可用后摄 '+cameras.length+' 个'
+      : '摄像头未就绪';
+    $('ipText').textContent=s.network.ip||'网络 --';
+    $('batteryText').textContent='电量 '+(s.sensors.battery>=0?s.sensors.battery+'%':'--');
+    $('hudState').textContent=state.mode;
+    $('hudState').style.color=state.mode==='手动'?'var(--cyan)':'var(--red)';
+    $('btnManual').classList.toggle('active',state.mode==='手动');
+    $('steerValue').innerHTML=(v.command.servo-90).toFixed(1)+'<small>°</small>';
+    $('throttleValue').innerHTML=v.command.throttle+'<small>%</small>';
+    $('recordValue').innerHTML=(data.frames||0)+'<small>帧</small>';
+    $('dataState').textContent=data.state||'空闲';
+    $('dataDuration').textContent=Math.round((data.duration_ms||0)/1000)+' 秒';
+    $('dataFrames').textContent=data.frames||0;
+    $('dataFps').textContent=(data.capture_fps||0).toFixed(1)+' 帧/秒';
+    $('dataImu').textContent=data.imu_samples||0;
+    $('dataControl').textContent=data.control_samples||0;
+    $('dataDropped').textContent=data.dropped_frames||0;
+    $('dataBytes').textContent=((data.bytes||0)/1048576).toFixed(1)+' MB';
+    $('btnDataStart').disabled=!!(data.recording||data.finalizing);
+    $('btnDataStop').disabled=!data.recording;
+    $('btnDataDownload').disabled=!data.zip_ready;
+    $('dataInfo').textContent=data.error
+      ? ('错误：'+data.error)
+      : data.zip_ready
+        ? ('最新数据包：'+data.zip_name+' · '+((data.zip_bytes||0)/1048576).toFixed(1)+' MB')
+        : data.recording
+          ? ('采集帧率 '+(data.capture_fps||0).toFixed(1)+' 帧/秒 · 控制 '+data.control_samples+' 条')
+          : '结束后自动生成 ZIP 数据包';
+    $('dataZipUrl').textContent=data.zip_ready
+      ? ('电脑下载：'+location.origin+'/api/data/latest.zip')
+      : '';
+    $('fpsText').textContent=cam.ready?cam.fps.toFixed(1)+' 帧/秒':'--';
+    $('carStateText').textContent=car.connected?'在线':'离线';
+    $('imuText').textContent=s.sensors.roll.toFixed(1)+'°/'+s.sensors.pitch.toFixed(1)+'°';
+    $('headingText').textContent=s.sensors.heading.toFixed(1)+'° / '+s.sensors.yawRate.toFixed(1)+'°/秒';
+    $('gpsText').textContent=s.sensors.lat!==null?(s.sensors.lat.toFixed(5)+','+s.sensors.lon.toFixed(5)):'无定位';
+    $('logText').textContent=log.latest||'--';
+    $('logText').title=log.latest||'';
+    if(!paramsDirty)fillParams(v.params);
+  }).catch(()=>{
+    $('carChip').className='chip bad';
+    $('carChip').querySelector('span').textContent='手机离线';
+  }).finally(()=>setTimeout(updateStatus,300));
+}
+updateStatus();
+
+const sliders=[
+  ['pMaxThrottle','vMaxThrottle','maxThrottle',''],
+  ['pMaxSteer','vMaxSteer','maxSteer','°']
+];
+function fillParams(p){
+  for(const [input,label,key,unit] of sliders){
+    const el=$(input);if(document.activeElement===el)continue;
+    el.value=p[key];$(label).textContent=p[key]+unit;
+  }
+}
+for(const [input,label,key,unit] of sliders){
+  $(input).addEventListener('input',e=>{
+    paramsDirty=true;$(label).textContent=e.target.value+unit;
+  });
+}
+$('applyParams').onclick=()=>{
+  const q=new URLSearchParams({maxThrottle:$('pMaxThrottle').value,maxSteer:$('pMaxSteer').value});
+  fetch('/api/params?'+q,{cache:'no-store'}).then(()=>{paramsDirty=false;updateStatus()});
+};
+
+const joy=$('joy'),knob=$('knob');
+function joyMove(ev){
+  const r=joy.getBoundingClientRect();
+  let x=(ev.clientX-r.left-r.width/2)/(r.width*.42);
+  let y=(ev.clientY-r.top-r.height/2)/(r.height*.42);
+  const len=Math.hypot(x,y);if(len>1){x/=len;y/=len}
+  state.joyX=x;state.joyY=y;
+  knob.style.transform=`translate(calc(-50% + ${x*74}px),calc(-50% + ${y*74}px))`;
+  state.manualActive=true;sendManual();
+}
+function joyEnd(){
+  state.manualActive=false;state.joyX=0;state.joyY=0;
+  knob.style.transform='translate(-50%,-50%)';
+  sendControl('manual',0,0);
+}
+joy.addEventListener('pointerdown',e=>{joy.setPointerCapture(e.pointerId);joyMove(e)});
+joy.addEventListener('pointermove',e=>{if(joy.hasPointerCapture(e.pointerId))joyMove(e)});
+joy.addEventListener('pointerup',joyEnd);
+joy.addEventListener('pointercancel',joyEnd);
+function sendManual(){
+  const now=Date.now();if(now-lastManualSend<70)return;lastManualSend=now;
+  sendControl('manual',-state.joyX*state.maxSteer,-state.joyY*state.maxThrottle);
+}
+setInterval(()=>{if(state.manualActive)sendManual()},80);
+
+function keyVec(){
+  let x=0,y=0;
+  if(state.key.has('a')||state.key.has('arrowleft'))x-=1;
+  if(state.key.has('d')||state.key.has('arrowright'))x+=1;
+  if(state.key.has('w')||state.key.has('arrowup'))y-=1;
+  if(state.key.has('s')||state.key.has('arrowdown'))y+=1;
+  const len=Math.hypot(x,y);if(len>1){x/=len;y/=len}
+  return{x,y};
+}
+addEventListener('keydown',e=>{
+  if(e.key===' '){sendControl('stop');e.preventDefault();return}
+  state.key.add(e.key.toLowerCase());
+  const v=keyVec();state.joyX=v.x;state.joyY=v.y;
+  if(v.x||v.y){state.manualActive=true;sendManual()}
+});
+addEventListener('keyup',e=>{
+  state.key.delete(e.key.toLowerCase());
+  const v=keyVec();state.joyX=v.x;state.joyY=v.y;
+  if(!v.x&&!v.y)joyEnd();else sendManual();
+});
+</script>
+</body>
+</html>

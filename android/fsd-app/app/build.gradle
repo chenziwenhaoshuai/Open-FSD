@@ -1,0 +1,50 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.ttcar.fsd"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.ttcar.fsd"
+        minSdk 29
+        targetSdk 35
+        versionCode 13
+        versionName "0.3.10"
+        ndk {
+            abiFilters "arm64-v8a"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    androidResources {
+        noCompress "onnx", "bin"
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging true
+            excludes += [
+                    "**/libQnnHtpPrepare.so",
+                    "**/libQnnHtpV*Skel.so",
+                    "**/libQnnHtpV*Stub.so",
+                    "**/libQnnDsp*.so"
+            ]
+        }
+    }
+}
+
+dependencies {
+    implementation "com.microsoft.onnxruntime:onnxruntime-android:1.32.0"
+}

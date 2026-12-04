@@ -1,0 +1,6 @@
+{
+  "pinion_cycle_deg": 30.0,
+  "ratio": 2.0,
+  "clear": true,
+  "non_zero": []
+}

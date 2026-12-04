@@ -1,0 +1,434 @@
+{
+  "range_deg": [
+    -35,
+    35
+  ],
+  "clear": true,
+  "angles_checked": 71,
+  "unintended_collisions": 0,
+  "phone_mount_vertical_clearance_mm": {
+    "highest_moving_part_z": 56.0,
+    "to_phone_holder_bottom": 8.0
+  },
+  "wheel_alignment": [
+    {
+      "wheel": "front_L",
+      "expected_axis_center_mm": [
+        -56.0,
+        60.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0221,
+      "pass": true
+    },
+    {
+      "wheel": "front_R",
+      "expected_axis_center_mm": [
+        56.0,
+        60.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0,
+      "pass": true
+    },
+    {
+      "wheel": "rear_L",
+      "expected_axis_center_mm": [
+        -56.0,
+        -100.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0221,
+      "pass": true
+    },
+    {
+      "wheel": "rear_R",
+      "expected_axis_center_mm": [
+        56.0,
+        -100.0,
+        28.0
+      ],
+      "max_planar_center_error_mm": 0.0,
+      "wheel_lock_axis_error_mm": 0.0,
+      "tread_low_z_mm": 0.0,
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "angle_deg": -35,
+      "collisions": [],
+      "intentional_contacts": [
+        {
+          "category": "steering_stop",
+          "a": "servo_horn",
+          "b": "servo_retainer",
+          "intersection_mm3": 0.2799
+        }
+      ]
+    },
+    {
+      "angle_deg": -34,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -33,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -32,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -31,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -30,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -29,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -28,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -27,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -26,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -25,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -24,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -23,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -22,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -21,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -20,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -19,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -18,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -17,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -16,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -15,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -14,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -13,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -12,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -11,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -10,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -9,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -8,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -7,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -6,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -5,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -4,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -3,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -2,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": -1,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 0,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 1,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 2,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 3,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 4,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 5,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 6,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 7,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 8,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 9,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 10,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 11,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 12,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 13,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 14,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 15,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 16,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 17,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 18,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 19,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 20,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 21,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 22,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 23,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 24,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 25,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 26,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 27,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 28,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 29,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 30,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 31,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 32,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 33,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 34,
+      "collisions": [],
+      "intentional_contacts": []
+    },
+    {
+      "angle_deg": 35,
+      "collisions": [],
+      "intentional_contacts": [
+        {
+          "category": "steering_stop",
+          "a": "servo_horn",
+          "b": "servo_retainer",
+          "intersection_mm3": 0.28
+        }
+      ]
+    }
+  ]
+}

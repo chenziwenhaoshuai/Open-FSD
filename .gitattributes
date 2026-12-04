@@ -1,0 +1,20 @@
+* text=auto
+
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+*.onnx binary
+*.bin binary
+*.3mf binary
+*.stl binary
+*.step binary
+*.glb binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.apk binary
